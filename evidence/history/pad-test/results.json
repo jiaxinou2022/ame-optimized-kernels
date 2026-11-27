@@ -1,0 +1,483 @@
+{
+  "elf_sha256": {
+    "A": "3480ce418e9d26d53a0fe750ebdeac607dc5a2b67a31c92631d3cede380ed1a3",
+    "B": "fd1ecfa0a0bd74e9ada08f27244063b531638a5df2b244cd1d0f8bcf07c984ba"
+  },
+  "cpu": "RiscvMinorCPU",
+  "clock": "1GHz",
+  "matrix_latency": 16,
+  "rounds": 2,
+  "records": [
+    {
+      "wall_seconds": 0.9186417339951731,
+      "roi": {
+        "expand": {
+          "cycles": 67498,
+          "instructions": 3311
+        }
+      },
+      "run_dir": "$LOCAL_WORKSPACE/ako-workspaces/ame-gem5/solution/results/pad-test/expand_tail/A0",
+      "cycles": 67498,
+      "instructions": 3311,
+      "matrix_instructions": 2,
+      "output_sha256": "4537da80ea42f5920977ebfb034617cf1f38d9f60e4cb7b5e7f50baf7a186d54",
+      "case": "expand_tail",
+      "variant": "A",
+      "iteration": 0,
+      "header": [
+        4705493384016769073,
+        2,
+        3,
+        2,
+        0,
+        9,
+        0,
+        63,
+        1,
+        0,
+        0,
+        0
+      ],
+      "input_sha256": "7dead8e7fe4c5f9de3cdffd487afbab32a8d176dfc1294888e904011cd2a44ea"
+    },
+    {
+      "wall_seconds": 0.8681522680271883,
+      "roi": {
+        "expand": {
+          "cycles": 67279,
+          "instructions": 3312
+        }
+      },
+      "run_dir": "$LOCAL_WORKSPACE/ako-workspaces/ame-gem5/solution/results/pad-test/expand_tail/B0",
+      "cycles": 67279,
+      "instructions": 3312,
+      "matrix_instructions": 2,
+      "output_sha256": "4537da80ea42f5920977ebfb034617cf1f38d9f60e4cb7b5e7f50baf7a186d54",
+      "case": "expand_tail",
+      "variant": "B",
+      "iteration": 0,
+      "header": [
+        4705493384016769073,
+        2,
+        3,
+        2,
+        0,
+        9,
+        0,
+        63,
+        1,
+        0,
+        0,
+        0
+      ],
+      "input_sha256": "7dead8e7fe4c5f9de3cdffd487afbab32a8d176dfc1294888e904011cd2a44ea"
+    },
+    {
+      "wall_seconds": 0.9180831490084529,
+      "roi": {
+        "expand": {
+          "cycles": 67498,
+          "instructions": 3311
+        }
+      },
+      "run_dir": "$LOCAL_WORKSPACE/ako-workspaces/ame-gem5/solution/results/pad-test/expand_tail/A1",
+      "cycles": 67498,
+      "instructions": 3311,
+      "matrix_instructions": 2,
+      "output_sha256": "4537da80ea42f5920977ebfb034617cf1f38d9f60e4cb7b5e7f50baf7a186d54",
+      "case": "expand_tail",
+      "variant": "A",
+      "iteration": 1,
+      "header": [
+        4705493384016769073,
+        2,
+        3,
+        2,
+        0,
+        9,
+        0,
+        63,
+        1,
+        0,
+        0,
+        0
+      ],
+      "input_sha256": "7dead8e7fe4c5f9de3cdffd487afbab32a8d176dfc1294888e904011cd2a44ea"
+    },
+    {
+      "wall_seconds": 0.8676005360030103,
+      "roi": {
+        "expand": {
+          "cycles": 67279,
+          "instructions": 3312
+        }
+      },
+      "run_dir": "$LOCAL_WORKSPACE/ako-workspaces/ame-gem5/solution/results/pad-test/expand_tail/B1",
+      "cycles": 67279,
+      "instructions": 3312,
+      "matrix_instructions": 2,
+      "output_sha256": "4537da80ea42f5920977ebfb034617cf1f38d9f60e4cb7b5e7f50baf7a186d54",
+      "case": "expand_tail",
+      "variant": "B",
+      "iteration": 1,
+      "header": [
+        4705493384016769073,
+        2,
+        3,
+        2,
+        0,
+        9,
+        0,
+        63,
+        1,
+        0,
+        0,
+        0
+      ],
+      "input_sha256": "7dead8e7fe4c5f9de3cdffd487afbab32a8d176dfc1294888e904011cd2a44ea"
+    },
+    {
+      "wall_seconds": 1.6215691289980896,
+      "roi": {
+        "mapping": {
+          "cycles": 450333,
+          "instructions": 40417
+        }
+      },
+      "run_dir": "$LOCAL_WORKSPACE/ako-workspaces/ame-gem5/solution/results/pad-test/mapping_routes/A0",
+      "cycles": 450333,
+      "instructions": 40417,
+      "matrix_instructions": 7,
+      "output_sha256": "47602ef6b41be3befb43b679e3495a3079483f573f68c25c737c52922affeb7b",
+      "case": "mapping_routes",
+      "variant": "A",
+      "iteration": 0,
+      "header": [
+        4705493384016769073,
+        1,
+        256,
+        4,
+        64,
+        1984,
+        16,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "input_sha256": "07a591982ecbf209c7256098ccc35aba74af25df8c693a204490e25e0c9d384a"
+    },
+    {
+      "wall_seconds": 1.5703504740085918,
+      "roi": {
+        "mapping": {
+          "cycles": 449648,
+          "instructions": 40417
+        }
+      },
+      "run_dir": "$LOCAL_WORKSPACE/ako-workspaces/ame-gem5/solution/results/pad-test/mapping_routes/B0",
+      "cycles": 449648,
+      "instructions": 40417,
+      "matrix_instructions": 7,
+      "output_sha256": "47602ef6b41be3befb43b679e3495a3079483f573f68c25c737c52922affeb7b",
+      "case": "mapping_routes",
+      "variant": "B",
+      "iteration": 0,
+      "header": [
+        4705493384016769073,
+        1,
+        256,
+        4,
+        64,
+        1984,
+        16,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "input_sha256": "07a591982ecbf209c7256098ccc35aba74af25df8c693a204490e25e0c9d384a"
+    },
+    {
+      "wall_seconds": 1.6232096779858693,
+      "roi": {
+        "mapping": {
+          "cycles": 450333,
+          "instructions": 40417
+        }
+      },
+      "run_dir": "$LOCAL_WORKSPACE/ako-workspaces/ame-gem5/solution/results/pad-test/mapping_routes/A1",
+      "cycles": 450333,
+      "instructions": 40417,
+      "matrix_instructions": 7,
+      "output_sha256": "47602ef6b41be3befb43b679e3495a3079483f573f68c25c737c52922affeb7b",
+      "case": "mapping_routes",
+      "variant": "A",
+      "iteration": 1,
+      "header": [
+        4705493384016769073,
+        1,
+        256,
+        4,
+        64,
+        1984,
+        16,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "input_sha256": "07a591982ecbf209c7256098ccc35aba74af25df8c693a204490e25e0c9d384a"
+    },
+    {
+      "wall_seconds": 1.5711249989981297,
+      "roi": {
+        "mapping": {
+          "cycles": 449648,
+          "instructions": 40417
+        }
+      },
+      "run_dir": "$LOCAL_WORKSPACE/ako-workspaces/ame-gem5/solution/results/pad-test/mapping_routes/B1",
+      "cycles": 449648,
+      "instructions": 40417,
+      "matrix_instructions": 7,
+      "output_sha256": "47602ef6b41be3befb43b679e3495a3079483f573f68c25c737c52922affeb7b",
+      "case": "mapping_routes",
+      "variant": "B",
+      "iteration": 1,
+      "header": [
+        4705493384016769073,
+        1,
+        256,
+        4,
+        64,
+        1984,
+        16,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "input_sha256": "07a591982ecbf209c7256098ccc35aba74af25df8c693a204490e25e0c9d384a"
+    },
+    {
+      "wall_seconds": 3.9284212049969938,
+      "roi": {
+        "expand": {
+          "cycles": 625806,
+          "instructions": 13307
+        },
+        "sf": {
+          "cycles": 179881,
+          "instructions": 3956
+        }
+      },
+      "run_dir": "$LOCAL_WORKSPACE/ako-workspaces/ame-gem5/solution/results/pad-test/sf_row/A0",
+      "cycles": 805687,
+      "instructions": 17263,
+      "matrix_instructions": 4,
+      "output_sha256": "a62d7b91bce78b6c9a090651c1ff81053c1203d455f8240a0e31ea7e208e74de",
+      "case": "sf_row",
+      "variant": "A",
+      "iteration": 0,
+      "header": [
+        4705493384016769073,
+        3,
+        16,
+        4,
+        0,
+        67,
+        0,
+        2048,
+        1,
+        64,
+        0,
+        0
+      ],
+      "input_sha256": "8c9860f4d654758b16b354cee2ac334ef5d042de5b8cda95be7cb0848bab43fa"
+    },
+    {
+      "wall_seconds": 3.978987218986731,
+      "roi": {
+        "expand": {
+          "cycles": 626236,
+          "instructions": 13308
+        },
+        "sf": {
+          "cycles": 108043,
+          "instructions": 4311
+        }
+      },
+      "run_dir": "$LOCAL_WORKSPACE/ako-workspaces/ame-gem5/solution/results/pad-test/sf_row/B0",
+      "cycles": 734279,
+      "instructions": 17619,
+      "matrix_instructions": 6,
+      "output_sha256": "a62d7b91bce78b6c9a090651c1ff81053c1203d455f8240a0e31ea7e208e74de",
+      "case": "sf_row",
+      "variant": "B",
+      "iteration": 0,
+      "header": [
+        4705493384016769073,
+        3,
+        16,
+        4,
+        0,
+        67,
+        0,
+        2048,
+        1,
+        64,
+        0,
+        0
+      ],
+      "input_sha256": "8c9860f4d654758b16b354cee2ac334ef5d042de5b8cda95be7cb0848bab43fa"
+    },
+    {
+      "wall_seconds": 3.878160051011946,
+      "roi": {
+        "expand": {
+          "cycles": 625806,
+          "instructions": 13307
+        },
+        "sf": {
+          "cycles": 179881,
+          "instructions": 3956
+        }
+      },
+      "run_dir": "$LOCAL_WORKSPACE/ako-workspaces/ame-gem5/solution/results/pad-test/sf_row/A1",
+      "cycles": 805687,
+      "instructions": 17263,
+      "matrix_instructions": 4,
+      "output_sha256": "a62d7b91bce78b6c9a090651c1ff81053c1203d455f8240a0e31ea7e208e74de",
+      "case": "sf_row",
+      "variant": "A",
+      "iteration": 1,
+      "header": [
+        4705493384016769073,
+        3,
+        16,
+        4,
+        0,
+        67,
+        0,
+        2048,
+        1,
+        64,
+        0,
+        0
+      ],
+      "input_sha256": "8c9860f4d654758b16b354cee2ac334ef5d042de5b8cda95be7cb0848bab43fa"
+    },
+    {
+      "wall_seconds": 3.9278671930078417,
+      "roi": {
+        "expand": {
+          "cycles": 626236,
+          "instructions": 13308
+        },
+        "sf": {
+          "cycles": 108043,
+          "instructions": 4311
+        }
+      },
+      "run_dir": "$LOCAL_WORKSPACE/ako-workspaces/ame-gem5/solution/results/pad-test/sf_row/B1",
+      "cycles": 734279,
+      "instructions": 17619,
+      "matrix_instructions": 6,
+      "output_sha256": "a62d7b91bce78b6c9a090651c1ff81053c1203d455f8240a0e31ea7e208e74de",
+      "case": "sf_row",
+      "variant": "B",
+      "iteration": 1,
+      "header": [
+        4705493384016769073,
+        3,
+        16,
+        4,
+        0,
+        67,
+        0,
+        2048,
+        1,
+        64,
+        0,
+        0
+      ],
+      "input_sha256": "8c9860f4d654758b16b354cee2ac334ef5d042de5b8cda95be7cb0848bab43fa"
+    }
+  ],
+  "summary": [
+    {
+      "case": "expand_tail",
+      "A": {
+        "cycles": 67498.0,
+        "instructions": 3311.0,
+        "wall_seconds": 0.918362441501813,
+        "cycle_range": [
+          67498,
+          67498
+        ]
+      },
+      "B": {
+        "cycles": 67279.0,
+        "instructions": 3312.0,
+        "wall_seconds": 0.8678764020150993,
+        "cycle_range": [
+          67279,
+          67279
+        ]
+      },
+      "cycle_speedup": 1.0032551018891482,
+      "wall_speedup": 1.0581719232940214
+    },
+    {
+      "case": "mapping_routes",
+      "A": {
+        "cycles": 450333.0,
+        "instructions": 40417.0,
+        "wall_seconds": 1.6223894034919795,
+        "cycle_range": [
+          450333,
+          450333
+        ]
+      },
+      "B": {
+        "cycles": 449648.0,
+        "instructions": 40417.0,
+        "wall_seconds": 1.5707377365033608,
+        "cycle_range": [
+          449648,
+          449648
+        ]
+      },
+      "cycle_speedup": 1.0015234138704052,
+      "wall_speedup": 1.032883699034061
+    },
+    {
+      "case": "sf_row",
+      "A": {
+        "cycles": 805687.0,
+        "instructions": 17263.0,
+        "wall_seconds": 3.90329062800447,
+        "cycle_range": [
+          805687,
+          805687
+        ]
+      },
+      "B": {
+        "cycles": 734279.0,
+        "instructions": 17619.0,
+        "wall_seconds": 3.9534272059972864,
+        "cycle_range": [
+          734279,
+          734279
+        ]
+      },
+      "cycle_speedup": 1.0972491382703304,
+      "wall_speedup": 0.987318198772761
+    }
+  ]
+}

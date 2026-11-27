@@ -1,0 +1,3 @@
+# The pinned tilelang-riscv CPU adapter and its toolchain are installed separately.
+torch>=2.5
+pytest>=8

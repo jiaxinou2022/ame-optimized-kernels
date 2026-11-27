@@ -1,0 +1,1405 @@
+{
+  "elf_sha256": {
+    "A": "8711085ad97b2e2059343f889e2e69d7a028e25ee5666ce2a6d0abdb0e954581",
+    "B": "ac2cd9a3ae35c76552c29dca58a6c3d695cd71b7797f234ef240d1ca2a86f988"
+  },
+  "cpu": "RiscvMinorCPU",
+  "clock": "1GHz",
+  "matrix_latency": 16,
+  "rounds": 2,
+  "records": [
+    {
+      "wall_seconds": 1.4200299420044757,
+      "roi": {
+        "mapping": {
+          "cycles": 29438,
+          "instructions": 2237
+        }
+      },
+      "run_dir": "$REPO/build/benchmarks/packaged/mapping_small/A0",
+      "cycles": 29438,
+      "instructions": 2237,
+      "matrix_instructions": 4,
+      "output_sha256": "04a0810b876c500fb2d3ed1999afe7201cd997ec6c429ea701c39d7112ac95e1",
+      "case": "mapping_small",
+      "variant": "A",
+      "iteration": 0,
+      "header": [
+        4705493384016769073,
+        1,
+        17,
+        3,
+        5,
+        66,
+        4,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "input_sha256": "75f13021cc9508f60d3b0c413c0923e744c9022b13d57d07481e52eb85ef14cd"
+    },
+    {
+      "wall_seconds": 0.9665708010143135,
+      "roi": {
+        "mapping": {
+          "cycles": 29247,
+          "instructions": 2237
+        }
+      },
+      "run_dir": "$REPO/build/benchmarks/packaged/mapping_small/B0",
+      "cycles": 29247,
+      "instructions": 2237,
+      "matrix_instructions": 4,
+      "output_sha256": "04a0810b876c500fb2d3ed1999afe7201cd997ec6c429ea701c39d7112ac95e1",
+      "case": "mapping_small",
+      "variant": "B",
+      "iteration": 0,
+      "header": [
+        4705493384016769073,
+        1,
+        17,
+        3,
+        5,
+        66,
+        4,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "input_sha256": "75f13021cc9508f60d3b0c413c0923e744c9022b13d57d07481e52eb85ef14cd"
+    },
+    {
+      "wall_seconds": 0.9671661549946293,
+      "roi": {
+        "mapping": {
+          "cycles": 29438,
+          "instructions": 2237
+        }
+      },
+      "run_dir": "$REPO/build/benchmarks/packaged/mapping_small/A1",
+      "cycles": 29438,
+      "instructions": 2237,
+      "matrix_instructions": 4,
+      "output_sha256": "04a0810b876c500fb2d3ed1999afe7201cd997ec6c429ea701c39d7112ac95e1",
+      "case": "mapping_small",
+      "variant": "A",
+      "iteration": 1,
+      "header": [
+        4705493384016769073,
+        1,
+        17,
+        3,
+        5,
+        66,
+        4,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "input_sha256": "75f13021cc9508f60d3b0c413c0923e744c9022b13d57d07481e52eb85ef14cd"
+    },
+    {
+      "wall_seconds": 0.9183434970036615,
+      "roi": {
+        "mapping": {
+          "cycles": 29247,
+          "instructions": 2237
+        }
+      },
+      "run_dir": "$REPO/build/benchmarks/packaged/mapping_small/B1",
+      "cycles": 29247,
+      "instructions": 2237,
+      "matrix_instructions": 4,
+      "output_sha256": "04a0810b876c500fb2d3ed1999afe7201cd997ec6c429ea701c39d7112ac95e1",
+      "case": "mapping_small",
+      "variant": "B",
+      "iteration": 1,
+      "header": [
+        4705493384016769073,
+        1,
+        17,
+        3,
+        5,
+        66,
+        4,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "input_sha256": "75f13021cc9508f60d3b0c413c0923e744c9022b13d57d07481e52eb85ef14cd"
+    },
+    {
+      "wall_seconds": 1.6694152480049524,
+      "roi": {
+        "mapping": {
+          "cycles": 450287,
+          "instructions": 40417
+        }
+      },
+      "run_dir": "$REPO/build/benchmarks/packaged/mapping_routes/A0",
+      "cycles": 450287,
+      "instructions": 40417,
+      "matrix_instructions": 7,
+      "output_sha256": "47602ef6b41be3befb43b679e3495a3079483f573f68c25c737c52922affeb7b",
+      "case": "mapping_routes",
+      "variant": "A",
+      "iteration": 0,
+      "header": [
+        4705493384016769073,
+        1,
+        256,
+        4,
+        64,
+        1984,
+        16,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "input_sha256": "07a591982ecbf209c7256098ccc35aba74af25df8c693a204490e25e0c9d384a"
+    },
+    {
+      "wall_seconds": 1.6694391799974255,
+      "roi": {
+        "mapping": {
+          "cycles": 450516,
+          "instructions": 40417
+        }
+      },
+      "run_dir": "$REPO/build/benchmarks/packaged/mapping_routes/B0",
+      "cycles": 450516,
+      "instructions": 40417,
+      "matrix_instructions": 7,
+      "output_sha256": "47602ef6b41be3befb43b679e3495a3079483f573f68c25c737c52922affeb7b",
+      "case": "mapping_routes",
+      "variant": "B",
+      "iteration": 0,
+      "header": [
+        4705493384016769073,
+        1,
+        256,
+        4,
+        64,
+        1984,
+        16,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "input_sha256": "07a591982ecbf209c7256098ccc35aba74af25df8c693a204490e25e0c9d384a"
+    },
+    {
+      "wall_seconds": 1.6694709250004962,
+      "roi": {
+        "mapping": {
+          "cycles": 450287,
+          "instructions": 40417
+        }
+      },
+      "run_dir": "$REPO/build/benchmarks/packaged/mapping_routes/A1",
+      "cycles": 450287,
+      "instructions": 40417,
+      "matrix_instructions": 7,
+      "output_sha256": "47602ef6b41be3befb43b679e3495a3079483f573f68c25c737c52922affeb7b",
+      "case": "mapping_routes",
+      "variant": "A",
+      "iteration": 1,
+      "header": [
+        4705493384016769073,
+        1,
+        256,
+        4,
+        64,
+        1984,
+        16,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "input_sha256": "07a591982ecbf209c7256098ccc35aba74af25df8c693a204490e25e0c9d384a"
+    },
+    {
+      "wall_seconds": 1.6693301560007967,
+      "roi": {
+        "mapping": {
+          "cycles": 450516,
+          "instructions": 40417
+        }
+      },
+      "run_dir": "$REPO/build/benchmarks/packaged/mapping_routes/B1",
+      "cycles": 450516,
+      "instructions": 40417,
+      "matrix_instructions": 7,
+      "output_sha256": "47602ef6b41be3befb43b679e3495a3079483f573f68c25c737c52922affeb7b",
+      "case": "mapping_routes",
+      "variant": "B",
+      "iteration": 1,
+      "header": [
+        4705493384016769073,
+        1,
+        256,
+        4,
+        64,
+        1984,
+        16,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "input_sha256": "07a591982ecbf209c7256098ccc35aba74af25df8c693a204490e25e0c9d384a"
+    },
+    {
+      "wall_seconds": 2.376405627990607,
+      "roi": {
+        "mapping": {
+          "cycles": 631403,
+          "instructions": 49108
+        }
+      },
+      "run_dir": "$REPO/build/benchmarks/packaged/mapping_experts/A0",
+      "cycles": 631403,
+      "instructions": 49108,
+      "matrix_instructions": 19,
+      "output_sha256": "bd4a855febce803a6528817387092bea65f109162202a909704724aa38cf7599",
+      "case": "mapping_experts",
+      "variant": "A",
+      "iteration": 0,
+      "header": [
+        4705493384016769073,
+        1,
+        256,
+        4,
+        256,
+        4864,
+        16,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "input_sha256": "3fd1a9bbfdc1087d89aaf8ea5846feb469ab00e599a5201c14747f21725fd0cd"
+    },
+    {
+      "wall_seconds": 2.6824065760010853,
+      "roi": {
+        "mapping": {
+          "cycles": 630768,
+          "instructions": 49108
+        }
+      },
+      "run_dir": "$REPO/build/benchmarks/packaged/mapping_experts/B0",
+      "cycles": 630768,
+      "instructions": 49108,
+      "matrix_instructions": 19,
+      "output_sha256": "bd4a855febce803a6528817387092bea65f109162202a909704724aa38cf7599",
+      "case": "mapping_experts",
+      "variant": "B",
+      "iteration": 0,
+      "header": [
+        4705493384016769073,
+        1,
+        256,
+        4,
+        256,
+        4864,
+        16,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "input_sha256": "3fd1a9bbfdc1087d89aaf8ea5846feb469ab00e599a5201c14747f21725fd0cd"
+    },
+    {
+      "wall_seconds": 2.48478190501919,
+      "roi": {
+        "mapping": {
+          "cycles": 631403,
+          "instructions": 49108
+        }
+      },
+      "run_dir": "$REPO/build/benchmarks/packaged/mapping_experts/A1",
+      "cycles": 631403,
+      "instructions": 49108,
+      "matrix_instructions": 19,
+      "output_sha256": "bd4a855febce803a6528817387092bea65f109162202a909704724aa38cf7599",
+      "case": "mapping_experts",
+      "variant": "A",
+      "iteration": 1,
+      "header": [
+        4705493384016769073,
+        1,
+        256,
+        4,
+        256,
+        4864,
+        16,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "input_sha256": "3fd1a9bbfdc1087d89aaf8ea5846feb469ab00e599a5201c14747f21725fd0cd"
+    },
+    {
+      "wall_seconds": 2.4804810130153783,
+      "roi": {
+        "mapping": {
+          "cycles": 630768,
+          "instructions": 49108
+        }
+      },
+      "run_dir": "$REPO/build/benchmarks/packaged/mapping_experts/B1",
+      "cycles": 630768,
+      "instructions": 49108,
+      "matrix_instructions": 19,
+      "output_sha256": "bd4a855febce803a6528817387092bea65f109162202a909704724aa38cf7599",
+      "case": "mapping_experts",
+      "variant": "B",
+      "iteration": 1,
+      "header": [
+        4705493384016769073,
+        1,
+        256,
+        4,
+        256,
+        4864,
+        16,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "input_sha256": "3fd1a9bbfdc1087d89aaf8ea5846feb469ab00e599a5201c14747f21725fd0cd"
+    },
+    {
+      "wall_seconds": 0.9699549259967171,
+      "roi": {
+        "expand": {
+          "cycles": 67498,
+          "instructions": 3311
+        }
+      },
+      "run_dir": "$REPO/build/benchmarks/packaged/expand_tail/A0",
+      "cycles": 67498,
+      "instructions": 3311,
+      "matrix_instructions": 2,
+      "output_sha256": "4537da80ea42f5920977ebfb034617cf1f38d9f60e4cb7b5e7f50baf7a186d54",
+      "case": "expand_tail",
+      "variant": "A",
+      "iteration": 0,
+      "header": [
+        4705493384016769073,
+        2,
+        3,
+        2,
+        0,
+        9,
+        0,
+        63,
+        1,
+        0,
+        0,
+        0
+      ],
+      "input_sha256": "7dead8e7fe4c5f9de3cdffd487afbab32a8d176dfc1294888e904011cd2a44ea"
+    },
+    {
+      "wall_seconds": 1.0179684470058419,
+      "roi": {
+        "expand": {
+          "cycles": 67544,
+          "instructions": 3312
+        }
+      },
+      "run_dir": "$REPO/build/benchmarks/packaged/expand_tail/B0",
+      "cycles": 67544,
+      "instructions": 3312,
+      "matrix_instructions": 2,
+      "output_sha256": "4537da80ea42f5920977ebfb034617cf1f38d9f60e4cb7b5e7f50baf7a186d54",
+      "case": "expand_tail",
+      "variant": "B",
+      "iteration": 0,
+      "header": [
+        4705493384016769073,
+        2,
+        3,
+        2,
+        0,
+        9,
+        0,
+        63,
+        1,
+        0,
+        0,
+        0
+      ],
+      "input_sha256": "7dead8e7fe4c5f9de3cdffd487afbab32a8d176dfc1294888e904011cd2a44ea"
+    },
+    {
+      "wall_seconds": 0.9685769219940994,
+      "roi": {
+        "expand": {
+          "cycles": 67498,
+          "instructions": 3311
+        }
+      },
+      "run_dir": "$REPO/build/benchmarks/packaged/expand_tail/A1",
+      "cycles": 67498,
+      "instructions": 3311,
+      "matrix_instructions": 2,
+      "output_sha256": "4537da80ea42f5920977ebfb034617cf1f38d9f60e4cb7b5e7f50baf7a186d54",
+      "case": "expand_tail",
+      "variant": "A",
+      "iteration": 1,
+      "header": [
+        4705493384016769073,
+        2,
+        3,
+        2,
+        0,
+        9,
+        0,
+        63,
+        1,
+        0,
+        0,
+        0
+      ],
+      "input_sha256": "7dead8e7fe4c5f9de3cdffd487afbab32a8d176dfc1294888e904011cd2a44ea"
+    },
+    {
+      "wall_seconds": 0.9676097409974318,
+      "roi": {
+        "expand": {
+          "cycles": 67544,
+          "instructions": 3312
+        }
+      },
+      "run_dir": "$REPO/build/benchmarks/packaged/expand_tail/B1",
+      "cycles": 67544,
+      "instructions": 3312,
+      "matrix_instructions": 2,
+      "output_sha256": "4537da80ea42f5920977ebfb034617cf1f38d9f60e4cb7b5e7f50baf7a186d54",
+      "case": "expand_tail",
+      "variant": "B",
+      "iteration": 1,
+      "header": [
+        4705493384016769073,
+        2,
+        3,
+        2,
+        0,
+        9,
+        0,
+        63,
+        1,
+        0,
+        0,
+        0
+      ],
+      "input_sha256": "7dead8e7fe4c5f9de3cdffd487afbab32a8d176dfc1294888e904011cd2a44ea"
+    },
+    {
+      "wall_seconds": 1.0669781079923268,
+      "roi": {
+        "expand": {
+          "cycles": 128377,
+          "instructions": 4546
+        }
+      },
+      "run_dir": "$REPO/build/benchmarks/packaged/expand_word_tail/A0",
+      "cycles": 128377,
+      "instructions": 4546,
+      "matrix_instructions": 2,
+      "output_sha256": "52593c167f3e360970a905dad1bddb92f8ae5fe8027b727e0c0b00f393a2d81b",
+      "case": "expand_word_tail",
+      "variant": "A",
+      "iteration": 0,
+      "header": [
+        4705493384016769073,
+        2,
+        16,
+        2,
+        0,
+        35,
+        0,
+        62,
+        4,
+        0,
+        0,
+        0
+      ],
+      "input_sha256": "42d23986a6ef4ce2eaec3a3828d51ec97b9548fa69ee8a72f4370576b6429ec0"
+    },
+    {
+      "wall_seconds": 1.2685201420099474,
+      "roi": {
+        "expand": {
+          "cycles": 128474,
+          "instructions": 4547
+        }
+      },
+      "run_dir": "$REPO/build/benchmarks/packaged/expand_word_tail/B0",
+      "cycles": 128474,
+      "instructions": 4547,
+      "matrix_instructions": 2,
+      "output_sha256": "52593c167f3e360970a905dad1bddb92f8ae5fe8027b727e0c0b00f393a2d81b",
+      "case": "expand_word_tail",
+      "variant": "B",
+      "iteration": 0,
+      "header": [
+        4705493384016769073,
+        2,
+        16,
+        2,
+        0,
+        35,
+        0,
+        62,
+        4,
+        0,
+        0,
+        0
+      ],
+      "input_sha256": "42d23986a6ef4ce2eaec3a3828d51ec97b9548fa69ee8a72f4370576b6429ec0"
+    },
+    {
+      "wall_seconds": 1.1683202749991324,
+      "roi": {
+        "expand": {
+          "cycles": 128377,
+          "instructions": 4546
+        }
+      },
+      "run_dir": "$REPO/build/benchmarks/packaged/expand_word_tail/A1",
+      "cycles": 128377,
+      "instructions": 4546,
+      "matrix_instructions": 2,
+      "output_sha256": "52593c167f3e360970a905dad1bddb92f8ae5fe8027b727e0c0b00f393a2d81b",
+      "case": "expand_word_tail",
+      "variant": "A",
+      "iteration": 1,
+      "header": [
+        4705493384016769073,
+        2,
+        16,
+        2,
+        0,
+        35,
+        0,
+        62,
+        4,
+        0,
+        0,
+        0
+      ],
+      "input_sha256": "42d23986a6ef4ce2eaec3a3828d51ec97b9548fa69ee8a72f4370576b6429ec0"
+    },
+    {
+      "wall_seconds": 1.1670745000010356,
+      "roi": {
+        "expand": {
+          "cycles": 128474,
+          "instructions": 4547
+        }
+      },
+      "run_dir": "$REPO/build/benchmarks/packaged/expand_word_tail/B1",
+      "cycles": 128474,
+      "instructions": 4547,
+      "matrix_instructions": 2,
+      "output_sha256": "52593c167f3e360970a905dad1bddb92f8ae5fe8027b727e0c0b00f393a2d81b",
+      "case": "expand_word_tail",
+      "variant": "B",
+      "iteration": 1,
+      "header": [
+        4705493384016769073,
+        2,
+        16,
+        2,
+        0,
+        35,
+        0,
+        62,
+        4,
+        0,
+        0,
+        0
+      ],
+      "input_sha256": "42d23986a6ef4ce2eaec3a3828d51ec97b9548fa69ee8a72f4370576b6429ec0"
+    },
+    {
+      "wall_seconds": 5.181699326989474,
+      "roi": {
+        "expand": {
+          "cycles": 1067613,
+          "instructions": 15725
+        }
+      },
+      "run_dir": "$REPO/build/benchmarks/packaged/expand_single/A0",
+      "cycles": 1067613,
+      "instructions": 15725,
+      "matrix_instructions": 2,
+      "output_sha256": "eacafcad95e6b02199325e8b8c19028832ffacc7f99609f14a65ec59778d8614",
+      "case": "expand_single",
+      "variant": "A",
+      "iteration": 0,
+      "header": [
+        4705493384016769073,
+        2,
+        8,
+        1,
+        0,
+        11,
+        0,
+        4096,
+        4,
+        0,
+        0,
+        0
+      ],
+      "input_sha256": "a24b73e14c6daaa05868263512f0b1a1dd981578fffd09d46eb292faf398159c"
+    },
+    {
+      "wall_seconds": 4.892101894016378,
+      "roi": {
+        "expand": {
+          "cycles": 1067839,
+          "instructions": 15726
+        }
+      },
+      "run_dir": "$REPO/build/benchmarks/packaged/expand_single/B0",
+      "cycles": 1067839,
+      "instructions": 15726,
+      "matrix_instructions": 2,
+      "output_sha256": "eacafcad95e6b02199325e8b8c19028832ffacc7f99609f14a65ec59778d8614",
+      "case": "expand_single",
+      "variant": "B",
+      "iteration": 0,
+      "header": [
+        4705493384016769073,
+        2,
+        8,
+        1,
+        0,
+        11,
+        0,
+        4096,
+        4,
+        0,
+        0,
+        0
+      ],
+      "input_sha256": "a24b73e14c6daaa05868263512f0b1a1dd981578fffd09d46eb292faf398159c"
+    },
+    {
+      "wall_seconds": 4.786970827000914,
+      "roi": {
+        "expand": {
+          "cycles": 1067613,
+          "instructions": 15725
+        }
+      },
+      "run_dir": "$REPO/build/benchmarks/packaged/expand_single/A1",
+      "cycles": 1067613,
+      "instructions": 15725,
+      "matrix_instructions": 2,
+      "output_sha256": "eacafcad95e6b02199325e8b8c19028832ffacc7f99609f14a65ec59778d8614",
+      "case": "expand_single",
+      "variant": "A",
+      "iteration": 1,
+      "header": [
+        4705493384016769073,
+        2,
+        8,
+        1,
+        0,
+        11,
+        0,
+        4096,
+        4,
+        0,
+        0,
+        0
+      ],
+      "input_sha256": "a24b73e14c6daaa05868263512f0b1a1dd981578fffd09d46eb292faf398159c"
+    },
+    {
+      "wall_seconds": 4.941184937983053,
+      "roi": {
+        "expand": {
+          "cycles": 1067839,
+          "instructions": 15726
+        }
+      },
+      "run_dir": "$REPO/build/benchmarks/packaged/expand_single/B1",
+      "cycles": 1067839,
+      "instructions": 15726,
+      "matrix_instructions": 2,
+      "output_sha256": "eacafcad95e6b02199325e8b8c19028832ffacc7f99609f14a65ec59778d8614",
+      "case": "expand_single",
+      "variant": "B",
+      "iteration": 1,
+      "header": [
+        4705493384016769073,
+        2,
+        8,
+        1,
+        0,
+        11,
+        0,
+        4096,
+        4,
+        0,
+        0,
+        0
+      ],
+      "input_sha256": "a24b73e14c6daaa05868263512f0b1a1dd981578fffd09d46eb292faf398159c"
+    },
+    {
+      "wall_seconds": 23.28888402201119,
+      "roi": {
+        "expand": {
+          "cycles": 2741208,
+          "instructions": 65515
+        }
+      },
+      "run_dir": "$REPO/build/benchmarks/packaged/expand_topk/A0",
+      "cycles": 2741208,
+      "instructions": 65515,
+      "matrix_instructions": 2,
+      "output_sha256": "56a931bf7e8f4b5ecd55d08b2864242e858db7db375e46ffc1a20becead7b674",
+      "case": "expand_topk",
+      "variant": "A",
+      "iteration": 0,
+      "header": [
+        4705493384016769073,
+        2,
+        16,
+        8,
+        0,
+        131,
+        0,
+        4096,
+        2,
+        0,
+        0,
+        0
+      ],
+      "input_sha256": "f8b58b0c42cdf48223409c669bb8a7a72177cc3a0a9933826ec728ef75f7b17c"
+    },
+    {
+      "wall_seconds": 22.71007571098744,
+      "roi": {
+        "expand": {
+          "cycles": 2741296,
+          "instructions": 65516
+        }
+      },
+      "run_dir": "$REPO/build/benchmarks/packaged/expand_topk/B0",
+      "cycles": 2741296,
+      "instructions": 65516,
+      "matrix_instructions": 2,
+      "output_sha256": "56a931bf7e8f4b5ecd55d08b2864242e858db7db375e46ffc1a20becead7b674",
+      "case": "expand_topk",
+      "variant": "B",
+      "iteration": 0,
+      "header": [
+        4705493384016769073,
+        2,
+        16,
+        8,
+        0,
+        131,
+        0,
+        4096,
+        2,
+        0,
+        0,
+        0
+      ],
+      "input_sha256": "f8b58b0c42cdf48223409c669bb8a7a72177cc3a0a9933826ec728ef75f7b17c"
+    },
+    {
+      "wall_seconds": 22.19688092698925,
+      "roi": {
+        "expand": {
+          "cycles": 2741208,
+          "instructions": 65515
+        }
+      },
+      "run_dir": "$REPO/build/benchmarks/packaged/expand_topk/A1",
+      "cycles": 2741208,
+      "instructions": 65515,
+      "matrix_instructions": 2,
+      "output_sha256": "56a931bf7e8f4b5ecd55d08b2864242e858db7db375e46ffc1a20becead7b674",
+      "case": "expand_topk",
+      "variant": "A",
+      "iteration": 1,
+      "header": [
+        4705493384016769073,
+        2,
+        16,
+        8,
+        0,
+        131,
+        0,
+        4096,
+        2,
+        0,
+        0,
+        0
+      ],
+      "input_sha256": "f8b58b0c42cdf48223409c669bb8a7a72177cc3a0a9933826ec728ef75f7b17c"
+    },
+    {
+      "wall_seconds": 22.176703092001844,
+      "roi": {
+        "expand": {
+          "cycles": 2741296,
+          "instructions": 65516
+        }
+      },
+      "run_dir": "$REPO/build/benchmarks/packaged/expand_topk/B1",
+      "cycles": 2741296,
+      "instructions": 65516,
+      "matrix_instructions": 2,
+      "output_sha256": "56a931bf7e8f4b5ecd55d08b2864242e858db7db375e46ffc1a20becead7b674",
+      "case": "expand_topk",
+      "variant": "B",
+      "iteration": 1,
+      "header": [
+        4705493384016769073,
+        2,
+        16,
+        8,
+        0,
+        131,
+        0,
+        4096,
+        2,
+        0,
+        0,
+        0
+      ],
+      "input_sha256": "f8b58b0c42cdf48223409c669bb8a7a72177cc3a0a9933826ec728ef75f7b17c"
+    },
+    {
+      "wall_seconds": 4.07531356200343,
+      "roi": {
+        "expand": {
+          "cycles": 625969,
+          "instructions": 13307
+        },
+        "sf": {
+          "cycles": 534097,
+          "instructions": 26801
+        }
+      },
+      "run_dir": "$REPO/build/benchmarks/packaged/sf_column/A0",
+      "cycles": 1160066,
+      "instructions": 40108,
+      "matrix_instructions": 4,
+      "output_sha256": "118c2b5282069562315b3fc486127fa90909291c73f1b5002ace4679931a4598",
+      "case": "sf_column",
+      "variant": "A",
+      "iteration": 0,
+      "header": [
+        4705493384016769073,
+        3,
+        16,
+        4,
+        0,
+        67,
+        0,
+        2048,
+        1,
+        64,
+        1,
+        0
+      ],
+      "input_sha256": "e40e796f443cb848953770ef9efd87dc07267d2bbcbd882c6efc23dfa410fc70"
+    },
+    {
+      "wall_seconds": 4.024408570985543,
+      "roi": {
+        "expand": {
+          "cycles": 626489,
+          "instructions": 13308
+        },
+        "sf": {
+          "cycles": 513803,
+          "instructions": 27609
+        }
+      },
+      "run_dir": "$REPO/build/benchmarks/packaged/sf_column/B0",
+      "cycles": 1140292,
+      "instructions": 40917,
+      "matrix_instructions": 4,
+      "output_sha256": "118c2b5282069562315b3fc486127fa90909291c73f1b5002ace4679931a4598",
+      "case": "sf_column",
+      "variant": "B",
+      "iteration": 0,
+      "header": [
+        4705493384016769073,
+        3,
+        16,
+        4,
+        0,
+        67,
+        0,
+        2048,
+        1,
+        64,
+        1,
+        0
+      ],
+      "input_sha256": "e40e796f443cb848953770ef9efd87dc07267d2bbcbd882c6efc23dfa410fc70"
+    },
+    {
+      "wall_seconds": 4.0743847329868,
+      "roi": {
+        "expand": {
+          "cycles": 625969,
+          "instructions": 13307
+        },
+        "sf": {
+          "cycles": 534097,
+          "instructions": 26801
+        }
+      },
+      "run_dir": "$REPO/build/benchmarks/packaged/sf_column/A1",
+      "cycles": 1160066,
+      "instructions": 40108,
+      "matrix_instructions": 4,
+      "output_sha256": "118c2b5282069562315b3fc486127fa90909291c73f1b5002ace4679931a4598",
+      "case": "sf_column",
+      "variant": "A",
+      "iteration": 1,
+      "header": [
+        4705493384016769073,
+        3,
+        16,
+        4,
+        0,
+        67,
+        0,
+        2048,
+        1,
+        64,
+        1,
+        0
+      ],
+      "input_sha256": "e40e796f443cb848953770ef9efd87dc07267d2bbcbd882c6efc23dfa410fc70"
+    },
+    {
+      "wall_seconds": 4.125617626006715,
+      "roi": {
+        "expand": {
+          "cycles": 626489,
+          "instructions": 13308
+        },
+        "sf": {
+          "cycles": 513803,
+          "instructions": 27609
+        }
+      },
+      "run_dir": "$REPO/build/benchmarks/packaged/sf_column/B1",
+      "cycles": 1140292,
+      "instructions": 40917,
+      "matrix_instructions": 4,
+      "output_sha256": "118c2b5282069562315b3fc486127fa90909291c73f1b5002ace4679931a4598",
+      "case": "sf_column",
+      "variant": "B",
+      "iteration": 1,
+      "header": [
+        4705493384016769073,
+        3,
+        16,
+        4,
+        0,
+        67,
+        0,
+        2048,
+        1,
+        64,
+        1,
+        0
+      ],
+      "input_sha256": "e40e796f443cb848953770ef9efd87dc07267d2bbcbd882c6efc23dfa410fc70"
+    },
+    {
+      "wall_seconds": 4.258879358996637,
+      "roi": {
+        "expand": {
+          "cycles": 626081,
+          "instructions": 13307
+        },
+        "sf": {
+          "cycles": 179701,
+          "instructions": 3956
+        }
+      },
+      "run_dir": "$REPO/build/benchmarks/packaged/sf_row/A0",
+      "cycles": 805782,
+      "instructions": 17263,
+      "matrix_instructions": 4,
+      "output_sha256": "a62d7b91bce78b6c9a090651c1ff81053c1203d455f8240a0e31ea7e208e74de",
+      "case": "sf_row",
+      "variant": "A",
+      "iteration": 0,
+      "header": [
+        4705493384016769073,
+        3,
+        16,
+        4,
+        0,
+        67,
+        0,
+        2048,
+        1,
+        64,
+        0,
+        0
+      ],
+      "input_sha256": "8c9860f4d654758b16b354cee2ac334ef5d042de5b8cda95be7cb0848bab43fa"
+    },
+    {
+      "wall_seconds": 4.033543181983987,
+      "roi": {
+        "expand": {
+          "cycles": 626117,
+          "instructions": 13308
+        },
+        "sf": {
+          "cycles": 104705,
+          "instructions": 4311
+        }
+      },
+      "run_dir": "$REPO/build/benchmarks/packaged/sf_row/B0",
+      "cycles": 730822,
+      "instructions": 17619,
+      "matrix_instructions": 6,
+      "output_sha256": "a62d7b91bce78b6c9a090651c1ff81053c1203d455f8240a0e31ea7e208e74de",
+      "case": "sf_row",
+      "variant": "B",
+      "iteration": 0,
+      "header": [
+        4705493384016769073,
+        3,
+        16,
+        4,
+        0,
+        67,
+        0,
+        2048,
+        1,
+        64,
+        0,
+        0
+      ],
+      "input_sha256": "8c9860f4d654758b16b354cee2ac334ef5d042de5b8cda95be7cb0848bab43fa"
+    },
+    {
+      "wall_seconds": 4.230749103997368,
+      "roi": {
+        "expand": {
+          "cycles": 626081,
+          "instructions": 13307
+        },
+        "sf": {
+          "cycles": 179701,
+          "instructions": 3956
+        }
+      },
+      "run_dir": "$REPO/build/benchmarks/packaged/sf_row/A1",
+      "cycles": 805782,
+      "instructions": 17263,
+      "matrix_instructions": 4,
+      "output_sha256": "a62d7b91bce78b6c9a090651c1ff81053c1203d455f8240a0e31ea7e208e74de",
+      "case": "sf_row",
+      "variant": "A",
+      "iteration": 1,
+      "header": [
+        4705493384016769073,
+        3,
+        16,
+        4,
+        0,
+        67,
+        0,
+        2048,
+        1,
+        64,
+        0,
+        0
+      ],
+      "input_sha256": "8c9860f4d654758b16b354cee2ac334ef5d042de5b8cda95be7cb0848bab43fa"
+    },
+    {
+      "wall_seconds": 4.277519822993781,
+      "roi": {
+        "expand": {
+          "cycles": 626117,
+          "instructions": 13308
+        },
+        "sf": {
+          "cycles": 104705,
+          "instructions": 4311
+        }
+      },
+      "run_dir": "$REPO/build/benchmarks/packaged/sf_row/B1",
+      "cycles": 730822,
+      "instructions": 17619,
+      "matrix_instructions": 6,
+      "output_sha256": "a62d7b91bce78b6c9a090651c1ff81053c1203d455f8240a0e31ea7e208e74de",
+      "case": "sf_row",
+      "variant": "B",
+      "iteration": 1,
+      "header": [
+        4705493384016769073,
+        3,
+        16,
+        4,
+        0,
+        67,
+        0,
+        2048,
+        1,
+        64,
+        0,
+        0
+      ],
+      "input_sha256": "8c9860f4d654758b16b354cee2ac334ef5d042de5b8cda95be7cb0848bab43fa"
+    }
+  ],
+  "summary": [
+    {
+      "case": "mapping_small",
+      "A": {
+        "cycles": 29438.0,
+        "instructions": 2237.0,
+        "wall_seconds": 1.1935980484995525,
+        "cycle_range": [
+          29438,
+          29438
+        ]
+      },
+      "B": {
+        "cycles": 29247.0,
+        "instructions": 2237.0,
+        "wall_seconds": 0.9424571490089875,
+        "cycle_range": [
+          29247,
+          29247
+        ]
+      },
+      "cycle_speedup": 1.006530584333436,
+      "wall_speedup": 1.2664746081608536
+    },
+    {
+      "case": "mapping_routes",
+      "A": {
+        "cycles": 450287.0,
+        "instructions": 40417.0,
+        "wall_seconds": 1.6694430865027243,
+        "cycle_range": [
+          450287,
+          450287
+        ]
+      },
+      "B": {
+        "cycles": 450516.0,
+        "instructions": 40417.0,
+        "wall_seconds": 1.6693846679991111,
+        "cycle_range": [
+          450516,
+          450516
+        ]
+      },
+      "cycle_speedup": 0.9994916939686936,
+      "wall_speedup": 1.0000349940338695
+    },
+    {
+      "case": "mapping_experts",
+      "A": {
+        "cycles": 631403.0,
+        "instructions": 49108.0,
+        "wall_seconds": 2.4305937665048987,
+        "cycle_range": [
+          631403,
+          631403
+        ]
+      },
+      "B": {
+        "cycles": 630768.0,
+        "instructions": 49108.0,
+        "wall_seconds": 2.581443794508232,
+        "cycle_range": [
+          630768,
+          630768
+        ]
+      },
+      "cycle_speedup": 1.001006709281384,
+      "wall_speedup": 0.9415636984526831
+    },
+    {
+      "case": "expand_tail",
+      "A": {
+        "cycles": 67498.0,
+        "instructions": 3311.0,
+        "wall_seconds": 0.9692659239954082,
+        "cycle_range": [
+          67498,
+          67498
+        ]
+      },
+      "B": {
+        "cycles": 67544.0,
+        "instructions": 3312.0,
+        "wall_seconds": 0.9927890940016368,
+        "cycle_range": [
+          67544,
+          67544
+        ]
+      },
+      "cycle_speedup": 0.999318962454104,
+      "wall_speedup": 0.9763059746039174
+    },
+    {
+      "case": "expand_word_tail",
+      "A": {
+        "cycles": 128377.0,
+        "instructions": 4546.0,
+        "wall_seconds": 1.1176491914957296,
+        "cycle_range": [
+          128377,
+          128377
+        ]
+      },
+      "B": {
+        "cycles": 128474.0,
+        "instructions": 4547.0,
+        "wall_seconds": 1.2177973210054915,
+        "cycle_range": [
+          128474,
+          128474
+        ]
+      },
+      "cycle_speedup": 0.99924498342077,
+      "wall_speedup": 0.9177628922462457
+    },
+    {
+      "case": "expand_single",
+      "A": {
+        "cycles": 1067613.0,
+        "instructions": 15725.0,
+        "wall_seconds": 4.984335076995194,
+        "cycle_range": [
+          1067613,
+          1067613
+        ]
+      },
+      "B": {
+        "cycles": 1067839.0,
+        "instructions": 15726.0,
+        "wall_seconds": 4.916643415999715,
+        "cycle_range": [
+          1067839,
+          1067839
+        ]
+      },
+      "cycle_speedup": 0.9997883576082163,
+      "wall_speedup": 1.0137678605642209
+    },
+    {
+      "case": "expand_topk",
+      "A": {
+        "cycles": 2741208.0,
+        "instructions": 65515.0,
+        "wall_seconds": 22.74288247450022,
+        "cycle_range": [
+          2741208,
+          2741208
+        ]
+      },
+      "B": {
+        "cycles": 2741296.0,
+        "instructions": 65516.0,
+        "wall_seconds": 22.443389401494642,
+        "cycle_range": [
+          2741296,
+          2741296
+        ]
+      },
+      "cycle_speedup": 0.9999678983955035,
+      "wall_speedup": 1.013344378054842
+    },
+    {
+      "case": "sf_column",
+      "A": {
+        "cycles": 1160066.0,
+        "instructions": 40108.0,
+        "wall_seconds": 4.074849147495115,
+        "cycle_range": [
+          1160066,
+          1160066
+        ]
+      },
+      "B": {
+        "cycles": 1140292.0,
+        "instructions": 40917.0,
+        "wall_seconds": 4.075013098496129,
+        "cycle_range": [
+          1140292,
+          1140292
+        ]
+      },
+      "cycle_speedup": 1.01734117226114,
+      "wall_speedup": 0.9999597667548421
+    },
+    {
+      "case": "sf_row",
+      "A": {
+        "cycles": 805782.0,
+        "instructions": 17263.0,
+        "wall_seconds": 4.244814231497003,
+        "cycle_range": [
+          805782,
+          805782
+        ]
+      },
+      "B": {
+        "cycles": 730822.0,
+        "instructions": 17619.0,
+        "wall_seconds": 4.155531502488884,
+        "cycle_range": [
+          730822,
+          730822
+        ]
+      },
+      "cycle_speedup": 1.102569435512341,
+      "wall_speedup": 1.0214852730522304
+    }
+  ]
+}

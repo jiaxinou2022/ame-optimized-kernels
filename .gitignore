@@ -1,0 +1,16 @@
+build/
+deps/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+.env
+.env.*
+*.elf
+*.o
+*.a
+*.so
+*.bin
+*.log
+.codex/
+.agents/

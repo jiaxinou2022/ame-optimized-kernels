@@ -1,0 +1,138 @@
+{
+  "source_commit": "39eb42a58468051340161e5d16bd195b437a0305",
+  "files": [
+    {
+      "path": "kernels/moe/get_fused_mapping.mlir",
+      "source": "ako-workspaces/ame-gem5/solution/get_fused_mapping.mlir",
+      "source_sha256": "092f96662926ab52c09d015b3236a69bbee96e17979d9580771721ba2949904c",
+      "published_sha256": "092f96662926ab52c09d015b3236a69bbee96e17979d9580771721ba2949904c",
+      "modified_for_packaging": false
+    },
+    {
+      "path": "kernels/moe/expand_to_fused.mlir",
+      "source": "ako-workspaces/ame-gem5/solution/expand_to_fused.mlir",
+      "source_sha256": "ca16eb28e1057382acfa288370f71a15a623c20f16355660c502f6475d6f32d8",
+      "published_sha256": "ca16eb28e1057382acfa288370f71a15a623c20f16355660c502f6475d6f32d8",
+      "modified_for_packaging": false
+    },
+    {
+      "path": "kernels/moe/driver.c",
+      "source": "ako-workspaces/ame-gem5/solution/driver.c",
+      "source_sha256": "f21658403ef1bfe0a65fe4b1c2c92b11f554b24cdb9665e89e51a02da1729ea2",
+      "published_sha256": "f21658403ef1bfe0a65fe4b1c2c92b11f554b24cdb9665e89e51a02da1729ea2",
+      "modified_for_packaging": false
+    },
+    {
+      "path": "kernels/moe/link.ld",
+      "source": "transplant/ame/link.ld",
+      "source_sha256": "74fd8437b7cac2a8775b83e5042dbc75dd06af3cd4f937ba1ee1f73d5d723617",
+      "published_sha256": "74fd8437b7cac2a8775b83e5042dbc75dd06af3cd4f937ba1ee1f73d5d723617",
+      "modified_for_packaging": false
+    },
+    {
+      "path": "kernels/moe/moe_ame.py",
+      "source": "transplant/ame/moe_ame.py",
+      "source_sha256": "63872cd6b710c2475289d2caf0e1b64a0482068a9a8ee5f7c42a448ae1a0fc3d",
+      "published_sha256": "200447228b7894ad7a347ed3c6df071d0d5b97e3b6613d55da0892e8cb100dab",
+      "modified_for_packaging": true
+    },
+    {
+      "path": "kernels/moe/check_codegen.py",
+      "source": "transplant/ame/check_codegen.py",
+      "source_sha256": "da45c1dbca6e349cb4a09a369e7c631a4eb462aa55406442cb6954b3631b65ee",
+      "published_sha256": "da45c1dbca6e349cb4a09a369e7c631a4eb462aa55406442cb6954b3631b65ee",
+      "modified_for_packaging": false
+    },
+    {
+      "path": "kernels/moe/benchmark.py",
+      "source": "transplant/ame/benchmark.py",
+      "source_sha256": "8f70434ac94d91eb6c68a1b548904cae7ae83b0c2b191e57bcf11a4395a27177",
+      "published_sha256": "01e5e35986aff87c23c38c81bbfac8cc0bc1c6964f4ec6e9d32bff292009f824",
+      "modified_for_packaging": true
+    },
+    {
+      "path": "kernels/moe/baseline/get_fused_mapping.mlir",
+      "source": "transplant/ame/get_fused_mapping.mlir",
+      "source_sha256": "092f96662926ab52c09d015b3236a69bbee96e17979d9580771721ba2949904c",
+      "published_sha256": "092f96662926ab52c09d015b3236a69bbee96e17979d9580771721ba2949904c",
+      "modified_for_packaging": false
+    },
+    {
+      "path": "kernels/moe/baseline/expand_to_fused.mlir",
+      "source": "transplant/ame/expand_to_fused.mlir",
+      "source_sha256": "aa387ffc17479c49220d52de06d624197dbd3d51c653368f93af267a7ac22ae5",
+      "published_sha256": "aa387ffc17479c49220d52de06d624197dbd3d51c653368f93af267a7ac22ae5",
+      "modified_for_packaging": false
+    },
+    {
+      "path": "kernels/moe/baseline/driver.c",
+      "source": "transplant/ame/driver.c",
+      "source_sha256": "c97ae21d0d693b298e3340fd93a03249563703b04cf4157a70ae99d8a2015a12",
+      "published_sha256": "c97ae21d0d693b298e3340fd93a03249563703b04cf4157a70ae99d8a2015a12",
+      "modified_for_packaging": false
+    },
+    {
+      "path": "tests/test_moe_ame.py",
+      "source": "ako-workspaces/ame-gem5/solution/test/test_moe_ame.py",
+      "source_sha256": "ecd1aa432022eef9476970e89a0e7f756e374f4d7e64773312e2a11f2c66afdc",
+      "published_sha256": "1d8b304bea7db9be42cf409a6ab4b969a1881bc905b16fdad60545fb3120db61",
+      "modified_for_packaging": true
+    },
+    {
+      "path": "tests/report.py",
+      "source": "ako-workspaces/ame-gem5/solution/test/report.py",
+      "source_sha256": "e96f31559131c19e7530ac560f9ed38d2e678f6ab6c1c842a72149217df27efb",
+      "published_sha256": "b5c0a402342f49a69e3eccb0e80fdbb9f9aac06343a0f623ed1b970e1be46dff",
+      "modified_for_packaging": true
+    },
+    {
+      "path": "reference/moe_cpu.py",
+      "source": "transplant/moe_cpu.py",
+      "source_sha256": "0f4afb61b58f95d115ab12f49e7b1168438ddf168ebc9297cbd557f5ed60c661",
+      "published_sha256": "0f4afb61b58f95d115ab12f49e7b1168438ddf168ebc9297cbd557f5ed60c661",
+      "modified_for_packaging": false
+    },
+    {
+      "path": "reference/test_moe_cpu.py",
+      "source": "transplant/test_moe_cpu.py",
+      "source_sha256": "6badd47a3153b7428b9748f49091c826fe188b9ad08acfa0c1bf5a82dd6699a4",
+      "published_sha256": "6badd47a3153b7428b9748f49091c826fe188b9ad08acfa0c1bf5a82dd6699a4",
+      "modified_for_packaging": false
+    },
+    {
+      "path": "scripts/install_toolchain.sh",
+      "source": "transplant/ame/install_toolchain.sh",
+      "source_sha256": "adb0b45a34553a2073e88ebab59dd9ac87d227af9ff9ce2bc8eeca3567d6794b",
+      "published_sha256": "cfdd6ed6cbe539b5eea15ff62dfc2f92bbbde8c4110badf92bfd340a1cfe4cc1",
+      "modified_for_packaging": true
+    },
+    {
+      "path": "scripts/build.sh",
+      "source": "ako-workspaces/ame-gem5/solution/scripts/build.sh",
+      "source_sha256": "9cb0907f56c6d9cf63b72a398b106a5f3447c1efd2830385dd67e83b10c518df",
+      "published_sha256": "d8eb3745498dcec02e04370d8fbc14cdb66170ea1e6d37f1d84b42e41e658e96",
+      "modified_for_packaging": true
+    },
+    {
+      "path": "docs/history/ITERATIONS.md",
+      "source": "ako-workspaces/ame-gem5/solution/ITERATIONS.md",
+      "source_sha256": "51acf37b06a10d7c33e57b734c801b4dce7949b54277f8293a9633d041ff5a1c",
+      "published_sha256": "9a863b5aea690d74ca5d2c429c6d72919a34487cc9345bb32c5e96185e853447",
+      "modified_for_packaging": true
+    },
+    {
+      "path": "docs/history/RESULTS.md",
+      "source": "ako-workspaces/ame-gem5/solution/RESULTS.md",
+      "source_sha256": "7535064465ac57b995c0023cda923ce86af66ffab81f9651c35082c6fc44e6ad",
+      "published_sha256": "36675d355af87452c5f8a7ec717e06835c053e85fb20a18b4e9e5042423a4845",
+      "modified_for_packaging": true
+    },
+    {
+      "path": "docs/history/PREVIOUS_OPTIMIZATION.md",
+      "source": "transplant/ame/OPTIMIZATION.md",
+      "source_sha256": "4c0205292fddaed1a40f2c7b110c643948d2470cef236a7ce6e9699ad169614b",
+      "published_sha256": "1ef24d51f836cc9961ab00c064c30a23873dd14dee8eb6fca8710a376fe39969",
+      "modified_for_packaging": true
+    }
+  ]
+}

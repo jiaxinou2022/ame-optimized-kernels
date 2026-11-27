@@ -1,0 +1,2614 @@
+[
+  {
+    "mode": 1,
+    "header": [
+      4705493384016769073,
+      1,
+      1,
+      1,
+      1,
+      0,
+      64,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "run_dir": "$REPO/build/tests/runs/mode1-68nh7ddv",
+    "input_sha256": "9c2cce0e7d68fd4c991154d7542c41f764f4c4a4567c96ee544dec59abfc8582",
+    "seconds": 0.9679185650020372,
+    "exit_code": 0,
+    "kernel_status": 0,
+    "output_bytes": 16,
+    "output_sha256": "6153e52c0381634203bc560e945063f9edcb117a04aa93eee328fac242960ca3",
+    "matrix_instructions": 4,
+    "roi": {
+      "mapping": {
+        "cycles": 9377,
+        "instructions": 539
+      }
+    },
+    "firmware_sha256": "ac2cd9a3ae35c76552c29dca58a6c3d695cd71b7797f234ef240d1ca2a86f988"
+  },
+  {
+    "mode": 1,
+    "header": [
+      4705493384016769073,
+      1,
+      31,
+      1,
+      5,
+      32,
+      4,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "run_dir": "$REPO/build/tests/runs/mode1-fg64ksdj",
+    "input_sha256": "6722b1adebc2d1593022dfe3c91265d3b5d258885d76b4585594f99c0e3be675",
+    "seconds": 1.0198492539930157,
+    "exit_code": 0,
+    "kernel_status": 0,
+    "output_bytes": 568,
+    "output_sha256": "e4f4ac8d2c0d6fe09dcf064077de1968ce5c3f0aa9b4f0a37042c17ffb9855f5",
+    "matrix_instructions": 4,
+    "roi": {
+      "mapping": {
+        "cycles": 21788,
+        "instructions": 1706
+      }
+    },
+    "firmware_sha256": "ac2cd9a3ae35c76552c29dca58a6c3d695cd71b7797f234ef240d1ca2a86f988"
+  },
+  {
+    "mode": 1,
+    "header": [
+      4705493384016769073,
+      1,
+      32,
+      1,
+      5,
+      32,
+      4,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "run_dir": "$REPO/build/tests/runs/mode1-f7nuch8k",
+    "input_sha256": "d6169582da8679c57f9c16be0cdad83c181e62e9770ce9764bdac17db6664566",
+    "seconds": 0.9687664639786817,
+    "exit_code": 0,
+    "kernel_status": 0,
+    "output_bytes": 572,
+    "output_sha256": "ef87d75969d2a6968c9b5a8336b851c4495faf2406d8a5668db0c042407ee484",
+    "matrix_instructions": 4,
+    "roi": {
+      "mapping": {
+        "cycles": 20933,
+        "instructions": 1663
+      }
+    },
+    "firmware_sha256": "ac2cd9a3ae35c76552c29dca58a6c3d695cd71b7797f234ef240d1ca2a86f988"
+  },
+  {
+    "mode": 1,
+    "header": [
+      4705493384016769073,
+      1,
+      33,
+      1,
+      5,
+      32,
+      4,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "run_dir": "$REPO/build/tests/runs/mode1-ssebqhfm",
+    "input_sha256": "8f23e552d4e2fe19377d7e25a6b2a8da9a34b64b7b47dcac6043f2581eebbd5d",
+    "seconds": 0.9182291759934742,
+    "exit_code": 0,
+    "kernel_status": 0,
+    "output_bytes": 576,
+    "output_sha256": "357484423c06525d3f2fd0ac8943e036cc2590f1592591a9b4264b3331dd82f3",
+    "matrix_instructions": 4,
+    "roi": {
+      "mapping": {
+        "cycles": 21642,
+        "instructions": 1706
+      }
+    },
+    "firmware_sha256": "ac2cd9a3ae35c76552c29dca58a6c3d695cd71b7797f234ef240d1ca2a86f988"
+  },
+  {
+    "mode": 1,
+    "header": [
+      4705493384016769073,
+      1,
+      17,
+      3,
+      5,
+      52,
+      4,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "run_dir": "$REPO/build/tests/runs/mode1-zs6xba4g",
+    "input_sha256": "e6b8cfb44b3a779d40ea3a2bd724e33c791445b44e3292357cd6169bef920a69",
+    "seconds": 1.3710018199926708,
+    "exit_code": 0,
+    "kernel_status": 0,
+    "output_bytes": 888,
+    "output_sha256": "ec8542ccaa89351759c6eb5482ab9765b4a0ce44d308b99d7246a89f5263ff88",
+    "matrix_instructions": 4,
+    "roi": {
+      "mapping": {
+        "cycles": 28768,
+        "instructions": 2337
+      }
+    },
+    "firmware_sha256": "ac2cd9a3ae35c76552c29dca58a6c3d695cd71b7797f234ef240d1ca2a86f988"
+  },
+  {
+    "mode": 1,
+    "header": [
+      4705493384016769073,
+      1,
+      129,
+      4,
+      9,
+      544,
+      16,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "run_dir": "$REPO/build/tests/runs/mode1-ak056qxm",
+    "input_sha256": "91fad81dca7bb72b576d6042bfa6658e7e1735a22484980401369d46748bddd7",
+    "seconds": 1.3192088670039084,
+    "exit_code": 0,
+    "kernel_status": 0,
+    "output_bytes": 8700,
+    "output_sha256": "eb06d635ed0e8a562979aff545b929e807cf4b820356828b8120244f6d29861a",
+    "matrix_instructions": 4,
+    "roi": {
+      "mapping": {
+        "cycles": 191764,
+        "instructions": 18286
+      }
+    },
+    "firmware_sha256": "ac2cd9a3ae35c76552c29dca58a6c3d695cd71b7797f234ef240d1ca2a86f988"
+  },
+  {
+    "mode": 1,
+    "header": [
+      4705493384016769073,
+      1,
+      600,
+      2,
+      3,
+      896,
+      7,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "run_dir": "$REPO/build/tests/runs/mode1-bi4wvied",
+    "input_sha256": "e09373fb9ce7e9aa6c098a326232da4fec58c997d6a9eb90b37503deef6d6ca0",
+    "seconds": 1.5196252799942158,
+    "exit_code": 0,
+    "kernel_status": 0,
+    "output_bytes": 15588,
+    "output_sha256": "5c4960e8319faf986d26ecfd59967e5aa3e11a17a221ad92f1ad77b4280e2419",
+    "matrix_instructions": 4,
+    "roi": {
+      "mapping": {
+        "cycles": 457435,
+        "instructions": 37240
+      }
+    },
+    "firmware_sha256": "ac2cd9a3ae35c76552c29dca58a6c3d695cd71b7797f234ef240d1ca2a86f988"
+  },
+  {
+    "mode": 1,
+    "header": [
+      4705493384016769073,
+      1,
+      600,
+      2,
+      3,
+      1200,
+      4,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "run_dir": "$REPO/build/tests/runs/mode1-7nhc570p",
+    "input_sha256": "882da1a687032e37ec8e4011603563ce53d6d04191402f8750b6d67660236c33",
+    "seconds": 1.530074793001404,
+    "exit_code": 0,
+    "kernel_status": 0,
+    "output_bytes": 19236,
+    "output_sha256": "5f6bf2b4529297c96b1bb439b362a69f3bb45b064af35e2cbb49b8f4cc68ed57",
+    "matrix_instructions": 4,
+    "roi": {
+      "mapping": {
+        "cycles": 434394,
+        "instructions": 44683
+      }
+    },
+    "firmware_sha256": "ac2cd9a3ae35c76552c29dca58a6c3d695cd71b7797f234ef240d1ca2a86f988"
+  },
+  {
+    "mode": 1,
+    "header": [
+      4705493384016769073,
+      1,
+      3,
+      2,
+      257,
+      48,
+      8,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "run_dir": "$REPO/build/tests/runs/mode1-xmho_4rt",
+    "input_sha256": "e184a84656c5d5163940b5c43bfc9da61d8c60e5ab160cbb207a505fca6b888b",
+    "seconds": 1.0685009759909008,
+    "exit_code": 0,
+    "kernel_status": 0,
+    "output_bytes": 3684,
+    "output_sha256": "4b7edf91c99caad169c4db6a1b2986c1061ba8465d3c3b0484fb90526547972a",
+    "matrix_instructions": 20,
+    "roi": {
+      "mapping": {
+        "cycles": 133892,
+        "instructions": 10241
+      }
+    },
+    "firmware_sha256": "ac2cd9a3ae35c76552c29dca58a6c3d695cd71b7797f234ef240d1ca2a86f988"
+  },
+  {
+    "mode": 1,
+    "header": [
+      4705493384016769073,
+      1,
+      3,
+      2,
+      513,
+      48,
+      8,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "run_dir": "$REPO/build/tests/runs/mode1-t19xsy5_",
+    "input_sha256": "88e4b8f50b83e5301022ccae6935de469d8f2e78ba6223edcdd3e4356091314d",
+    "seconds": 1.118297776003601,
+    "exit_code": 0,
+    "kernel_status": 0,
+    "output_bytes": 6756,
+    "output_sha256": "42164c397e44fc2d2f170e834576cdfb51c22d1dc3004433f7a5b2dc964cc297",
+    "matrix_instructions": 36,
+    "roi": {
+      "mapping": {
+        "cycles": 254484,
+        "instructions": 19762
+      }
+    },
+    "firmware_sha256": "ac2cd9a3ae35c76552c29dca58a6c3d695cd71b7797f234ef240d1ca2a86f988"
+  },
+  {
+    "mode": 1,
+    "header": [
+      4705493384016769073,
+      1,
+      129,
+      4,
+      1024,
+      6512,
+      16,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "run_dir": "$REPO/build/tests/runs/mode1-9814ynup",
+    "input_sha256": "34044bc59ba5a3240a797f09b5bcc61648ffa4fe5512731239539547dd155a7c",
+    "seconds": 3.0373645880026743,
+    "exit_code": 0,
+    "kernel_status": 0,
+    "output_bytes": 92496,
+    "output_sha256": "37f8bee6df78650af0896e370e081420a4570c5cf3615f7ea1c5b6fe5e0d3198",
+    "matrix_instructions": 67,
+    "roi": {
+      "mapping": {
+        "cycles": 868884,
+        "instructions": 60019
+      }
+    },
+    "firmware_sha256": "ac2cd9a3ae35c76552c29dca58a6c3d695cd71b7797f234ef240d1ca2a86f988"
+  },
+  {
+    "mode": 1,
+    "header": [
+      4705493384016769073,
+      1,
+      1024,
+      8,
+      64,
+      8512,
+      16,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "run_dir": "$REPO/build/tests/runs/mode1-i5_is5f6",
+    "input_sha256": "3c66e0197a5901f026f61c86542b4ee603adec5df16f7444cce82cdc20b7933f",
+    "seconds": 4.828216061025159,
+    "exit_code": 0,
+    "kernel_status": 0,
+    "output_bytes": 135680,
+    "output_sha256": "ed21b018cd616b5ebfbdd1fe98e8377a141f83e5cd9d21f6ab88bd116394e7ff",
+    "matrix_instructions": 7,
+    "roi": {
+      "mapping": {
+        "cycles": 2826282,
+        "instructions": 300899
+      }
+    },
+    "firmware_sha256": "ac2cd9a3ae35c76552c29dca58a6c3d695cd71b7797f234ef240d1ca2a86f988"
+  },
+  {
+    "mode": 1,
+    "header": [
+      4705493384016769073,
+      1,
+      0,
+      2,
+      5,
+      0,
+      4,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "run_dir": "$REPO/build/tests/runs/mode1-u7a4zoba",
+    "input_sha256": "c2914e09e0027422555822ee82c696c8e7b7dacf44bf6f81125a251a7c939296",
+    "seconds": 0.9180544220143929,
+    "exit_code": 0,
+    "kernel_status": 0,
+    "output_bytes": 60,
+    "output_sha256": "db2f757eead7e53987e7557358aafa1525f30e648fd7717fa7c1cefed0477382",
+    "matrix_instructions": 4,
+    "roi": {
+      "mapping": {
+        "cycles": 10012,
+        "instructions": 598
+      }
+    },
+    "firmware_sha256": "ac2cd9a3ae35c76552c29dca58a6c3d695cd71b7797f234ef240d1ca2a86f988"
+  },
+  {
+    "mode": 1,
+    "header": [
+      4705493384016769073,
+      1,
+      2,
+      2,
+      3,
+      19,
+      4,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "run_dir": "$REPO/build/tests/runs/mode1-0gjgw0ik",
+    "input_sha256": "29ef78bf5a201db72f04668c69660f0c4b240a8804801d7e39e226e2ff9ab9db",
+    "seconds": 0.8675756359880324,
+    "exit_code": 0,
+    "kernel_status": 0,
+    "output_bytes": 280,
+    "output_sha256": "764d217cee434640cd33da14625815590724a8a2468446cdd44792ac18fc6b3e",
+    "matrix_instructions": 4,
+    "roi": {
+      "mapping": {
+        "cycles": 11946,
+        "instructions": 731
+      }
+    },
+    "firmware_sha256": "ac2cd9a3ae35c76552c29dca58a6c3d695cd71b7797f234ef240d1ca2a86f988"
+  },
+  {
+    "mode": 1,
+    "header": [
+      4705493384016769073,
+      1,
+      9,
+      2,
+      3,
+      19,
+      4,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "run_dir": "$REPO/build/tests/runs/mode1-vyagg8e2",
+    "input_sha256": "c8b2b56db88edefe2406d74be2a5d2c609a9e95caf44c5b98a67325c2602ecb9",
+    "seconds": 0.9179152249998879,
+    "exit_code": 0,
+    "kernel_status": 0,
+    "output_bytes": 336,
+    "output_sha256": "927ad68ad6165907542a6e8e6248a1e5f8c9f1afd398f797e9064193e4565819",
+    "matrix_instructions": 4,
+    "roi": {
+      "mapping": {
+        "cycles": 14456,
+        "instructions": 840
+      }
+    },
+    "firmware_sha256": "ac2cd9a3ae35c76552c29dca58a6c3d695cd71b7797f234ef240d1ca2a86f988"
+  },
+  {
+    "mode": 2,
+    "header": [
+      4705493384016769073,
+      2,
+      3,
+      2,
+      0,
+      7,
+      0,
+      1,
+      4,
+      0,
+      0,
+      0
+    ],
+    "run_dir": "$REPO/build/tests/runs/mode2-epp17d56",
+    "input_sha256": "cf9ba061c5aee9ff1a9d1fe52417864ffc99da095b7a6d7e0b096ac0815db2ea",
+    "seconds": 0.918052152992459,
+    "exit_code": 0,
+    "kernel_status": 0,
+    "output_bytes": 28,
+    "output_sha256": "fb50cc25910546bf1226123cef4414721f8be154c82c42dad7f3cb51a8ae4b62",
+    "matrix_instructions": 2,
+    "roi": {
+      "expand": {
+        "cycles": 8213,
+        "instructions": 320
+      }
+    },
+    "firmware_sha256": "ac2cd9a3ae35c76552c29dca58a6c3d695cd71b7797f234ef240d1ca2a86f988"
+  },
+  {
+    "mode": 2,
+    "header": [
+      4705493384016769073,
+      2,
+      3,
+      2,
+      0,
+      7,
+      0,
+      63,
+      4,
+      0,
+      0,
+      0
+    ],
+    "run_dir": "$REPO/build/tests/runs/mode2-hb_r0tkv",
+    "input_sha256": "d0ec4db2182969553835c03148695280823b4e4db49c6deca004dac1664fa38a",
+    "seconds": 0.9676707439939491,
+    "exit_code": 0,
+    "kernel_status": 0,
+    "output_bytes": 1764,
+    "output_sha256": "44de77ee35bfa1ec0b972b7e97f1be73ce7f5b4e1d5a5588e5cc34b46692d8cf",
+    "matrix_instructions": 2,
+    "roi": {
+      "expand": {
+        "cycles": 49654,
+        "instructions": 1649
+      }
+    },
+    "firmware_sha256": "ac2cd9a3ae35c76552c29dca58a6c3d695cd71b7797f234ef240d1ca2a86f988"
+  },
+  {
+    "mode": 2,
+    "header": [
+      4705493384016769073,
+      2,
+      3,
+      2,
+      0,
+      7,
+      0,
+      64,
+      4,
+      0,
+      0,
+      0
+    ],
+    "run_dir": "$REPO/build/tests/runs/mode2-leu4e9gc",
+    "input_sha256": "81a0ad7be9983179877d53e22a7adf7487618d9d731033aabee6bb734541e083",
+    "seconds": 0.9674733349820599,
+    "exit_code": 0,
+    "kernel_status": 0,
+    "output_bytes": 1792,
+    "output_sha256": "21b16d506342cbc3a507e8eea87dfa8e4b6e56db7125f6c3a32428ff55ce5d83",
+    "matrix_instructions": 2,
+    "roi": {
+      "expand": {
+        "cycles": 23642,
+        "instructions": 618
+      }
+    },
+    "firmware_sha256": "ac2cd9a3ae35c76552c29dca58a6c3d695cd71b7797f234ef240d1ca2a86f988"
+  },
+  {
+    "mode": 2,
+    "header": [
+      4705493384016769073,
+      2,
+      3,
+      2,
+      0,
+      7,
+      0,
+      65,
+      4,
+      0,
+      0,
+      0
+    ],
+    "run_dir": "$REPO/build/tests/runs/mode2-ssxda8dh",
+    "input_sha256": "02569bbf72f136074d3a74a37655dac255af99a2bfe876a5c95d3a783c160027",
+    "seconds": 0.9173989389964845,
+    "exit_code": 0,
+    "kernel_status": 0,
+    "output_bytes": 1820,
+    "output_sha256": "bf57cb53a4298cde4d07deb64b8475e297cafa0917bdd45b936c51201cfb14d8",
+    "matrix_instructions": 2,
+    "roi": {
+      "expand": {
+        "cycles": 25615,
+        "instructions": 697
+      }
+    },
+    "firmware_sha256": "ac2cd9a3ae35c76552c29dca58a6c3d695cd71b7797f234ef240d1ca2a86f988"
+  },
+  {
+    "mode": 2,
+    "header": [
+      4705493384016769073,
+      2,
+      3,
+      2,
+      0,
+      7,
+      0,
+      129,
+      4,
+      0,
+      0,
+      0
+    ],
+    "run_dir": "$REPO/build/tests/runs/mode2-c2yrq_c5",
+    "input_sha256": "283390acf2c49d6462031a1aa010544902c8b8712fbdb86ba789a35185f27b4d",
+    "seconds": 1.0182441910146736,
+    "exit_code": 0,
+    "kernel_status": 0,
+    "output_bytes": 3612,
+    "output_sha256": "f94bfe78ac04c1c0cc526101169591ddbaac8b7c804777a9314133abfcfb062a",
+    "matrix_instructions": 2,
+    "roi": {
+      "expand": {
+        "cycles": 41399,
+        "instructions": 921
+      }
+    },
+    "firmware_sha256": "ac2cd9a3ae35c76552c29dca58a6c3d695cd71b7797f234ef240d1ca2a86f988"
+  },
+  {
+    "mode": 2,
+    "header": [
+      4705493384016769073,
+      2,
+      3,
+      2,
+      0,
+      7,
+      0,
+      1,
+      2,
+      0,
+      0,
+      0
+    ],
+    "run_dir": "$REPO/build/tests/runs/mode2-k8ytvl0k",
+    "input_sha256": "ab3087471bf2197f81f15b644c670e326e79693b01bb72e1e5190c4f4090e424",
+    "seconds": 0.9758495219866745,
+    "exit_code": 0,
+    "kernel_status": 0,
+    "output_bytes": 14,
+    "output_sha256": "4f75b89f1330b66d5fc13abf5df740654608fbbef62c014b03e527f8fd33baa3",
+    "matrix_instructions": 2,
+    "roi": {
+      "expand": {
+        "cycles": 7495,
+        "instructions": 320
+      }
+    },
+    "firmware_sha256": "ac2cd9a3ae35c76552c29dca58a6c3d695cd71b7797f234ef240d1ca2a86f988"
+  },
+  {
+    "mode": 2,
+    "header": [
+      4705493384016769073,
+      2,
+      3,
+      2,
+      0,
+      7,
+      0,
+      63,
+      2,
+      0,
+      0,
+      0
+    ],
+    "run_dir": "$REPO/build/tests/runs/mode2-6x7r5alz",
+    "input_sha256": "347eac337e82df3e59ffdb30cbcfcbdb5e6846231653dab91c6e85cf8fb8389d",
+    "seconds": 0.9316368690051604,
+    "exit_code": 0,
+    "kernel_status": 0,
+    "output_bytes": 882,
+    "output_sha256": "f17ac2b2718cc45d7270cbfddad7c6af27d5711d72210f8b8037a1cec340dfbf",
+    "matrix_instructions": 2,
+    "roi": {
+      "expand": {
+        "cycles": 58607,
+        "instructions": 2689
+      }
+    },
+    "firmware_sha256": "ac2cd9a3ae35c76552c29dca58a6c3d695cd71b7797f234ef240d1ca2a86f988"
+  },
+  {
+    "mode": 2,
+    "header": [
+      4705493384016769073,
+      2,
+      3,
+      2,
+      0,
+      7,
+      0,
+      64,
+      2,
+      0,
+      0,
+      0
+    ],
+    "run_dir": "$REPO/build/tests/runs/mode2-dg1niv8g",
+    "input_sha256": "982eced50697a72c72a64c52fcb6742852a106736f654074792d00948a86335c",
+    "seconds": 0.9802905030082911,
+    "exit_code": 0,
+    "kernel_status": 0,
+    "output_bytes": 896,
+    "output_sha256": "9fd7df87514b35f5dceb14c22b80ea13bb175b4dad4807d8615402f92474d462",
+    "matrix_instructions": 2,
+    "roi": {
+      "expand": {
+        "cycles": 16016,
+        "instructions": 506
+      }
+    },
+    "firmware_sha256": "ac2cd9a3ae35c76552c29dca58a6c3d695cd71b7797f234ef240d1ca2a86f988"
+  },
+  {
+    "mode": 2,
+    "header": [
+      4705493384016769073,
+      2,
+      3,
+      2,
+      0,
+      7,
+      0,
+      65,
+      2,
+      0,
+      0,
+      0
+    ],
+    "run_dir": "$REPO/build/tests/runs/mode2-3w2jp5qr",
+    "input_sha256": "fd78ec772d7de2789eeac284ee5e287066bc257bc02bf309113bc26dbb4b0f44",
+    "seconds": 0.8755686660006177,
+    "exit_code": 0,
+    "kernel_status": 0,
+    "output_bytes": 910,
+    "output_sha256": "b379efe5b1f4bbb1bdabc3648111b3ace2ef34dc5267cc1d5893b730690d9f51",
+    "matrix_instructions": 2,
+    "roi": {
+      "expand": {
+        "cycles": 16782,
+        "instructions": 585
+      }
+    },
+    "firmware_sha256": "ac2cd9a3ae35c76552c29dca58a6c3d695cd71b7797f234ef240d1ca2a86f988"
+  },
+  {
+    "mode": 2,
+    "header": [
+      4705493384016769073,
+      2,
+      3,
+      2,
+      0,
+      7,
+      0,
+      129,
+      2,
+      0,
+      0,
+      0
+    ],
+    "run_dir": "$REPO/build/tests/runs/mode2-wuyvw25z",
+    "input_sha256": "a8b621a6f6681485b1d6383efef7aa2c7914b1c951bf4594b76505ffed9fe0b6",
+    "seconds": 1.0217027160106227,
+    "exit_code": 0,
+    "kernel_status": 0,
+    "output_bytes": 1806,
+    "output_sha256": "45441fcc7ec8df32d2e0336849b476a5a3934cff78622725e7cc703e09fbae97",
+    "matrix_instructions": 2,
+    "roi": {
+      "expand": {
+        "cycles": 24574,
+        "instructions": 697
+      }
+    },
+    "firmware_sha256": "ac2cd9a3ae35c76552c29dca58a6c3d695cd71b7797f234ef240d1ca2a86f988"
+  },
+  {
+    "mode": 2,
+    "header": [
+      4705493384016769073,
+      2,
+      3,
+      2,
+      0,
+      7,
+      0,
+      1,
+      2,
+      0,
+      0,
+      0
+    ],
+    "run_dir": "$REPO/build/tests/runs/mode2-l9dnnil5",
+    "input_sha256": "8a3b07de0e8f444ea1d54cfc5114d83b19dc3aaae8f4c1e42945442e57f88950",
+    "seconds": 0.8712189799989574,
+    "exit_code": 0,
+    "kernel_status": 0,
+    "output_bytes": 14,
+    "output_sha256": "152d3dee8684ba3643f6389190f38e186b62376c0dd895d1179440ce24eaaad5",
+    "matrix_instructions": 2,
+    "roi": {
+      "expand": {
+        "cycles": 7495,
+        "instructions": 320
+      }
+    },
+    "firmware_sha256": "ac2cd9a3ae35c76552c29dca58a6c3d695cd71b7797f234ef240d1ca2a86f988"
+  },
+  {
+    "mode": 2,
+    "header": [
+      4705493384016769073,
+      2,
+      3,
+      2,
+      0,
+      7,
+      0,
+      63,
+      2,
+      0,
+      0,
+      0
+    ],
+    "run_dir": "$REPO/build/tests/runs/mode2-_04r11lw",
+    "input_sha256": "9346684cd5d82de222bb0d9a7249055283843e219d63d6e792644bf04df6cee1",
+    "seconds": 0.9196768999972846,
+    "exit_code": 0,
+    "kernel_status": 0,
+    "output_bytes": 882,
+    "output_sha256": "b2864bc251c248f5f5bc2839fb8b734bb19597669ff182a216dcfb92a0eb9b88",
+    "matrix_instructions": 2,
+    "roi": {
+      "expand": {
+        "cycles": 58607,
+        "instructions": 2689
+      }
+    },
+    "firmware_sha256": "ac2cd9a3ae35c76552c29dca58a6c3d695cd71b7797f234ef240d1ca2a86f988"
+  },
+  {
+    "mode": 2,
+    "header": [
+      4705493384016769073,
+      2,
+      3,
+      2,
+      0,
+      7,
+      0,
+      64,
+      2,
+      0,
+      0,
+      0
+    ],
+    "run_dir": "$REPO/build/tests/runs/mode2-66qrhw_b",
+    "input_sha256": "830de7cd3b168ae0841b854120b036cc5ab25c9ad4ca9cd0c745049be0ec4776",
+    "seconds": 0.9185105950164143,
+    "exit_code": 0,
+    "kernel_status": 0,
+    "output_bytes": 896,
+    "output_sha256": "5d1698586690551cf05211b8fe37ca77de1a1ba69d1c4fbdd4ee89dde2b950c5",
+    "matrix_instructions": 2,
+    "roi": {
+      "expand": {
+        "cycles": 16016,
+        "instructions": 506
+      }
+    },
+    "firmware_sha256": "ac2cd9a3ae35c76552c29dca58a6c3d695cd71b7797f234ef240d1ca2a86f988"
+  },
+  {
+    "mode": 2,
+    "header": [
+      4705493384016769073,
+      2,
+      3,
+      2,
+      0,
+      7,
+      0,
+      65,
+      2,
+      0,
+      0,
+      0
+    ],
+    "run_dir": "$REPO/build/tests/runs/mode2-9pf_02wx",
+    "input_sha256": "c36d4792df63340069dc2bf2cce9b6bd8c325a1085d13ef490b90e7793f9d9c0",
+    "seconds": 0.9172174859850202,
+    "exit_code": 0,
+    "kernel_status": 0,
+    "output_bytes": 910,
+    "output_sha256": "7dc2bcb5f2df49e70bff7026c6a5fca05a305bbeaa81aacd74e59290e3c19cef",
+    "matrix_instructions": 2,
+    "roi": {
+      "expand": {
+        "cycles": 16782,
+        "instructions": 585
+      }
+    },
+    "firmware_sha256": "ac2cd9a3ae35c76552c29dca58a6c3d695cd71b7797f234ef240d1ca2a86f988"
+  },
+  {
+    "mode": 2,
+    "header": [
+      4705493384016769073,
+      2,
+      3,
+      2,
+      0,
+      7,
+      0,
+      129,
+      2,
+      0,
+      0,
+      0
+    ],
+    "run_dir": "$REPO/build/tests/runs/mode2-buw2oz0a",
+    "input_sha256": "1f5f5c7f714f7fc697257245f6280e23ba122a97eaceed32af6590fe27c3a354",
+    "seconds": 1.017931167007191,
+    "exit_code": 0,
+    "kernel_status": 0,
+    "output_bytes": 1806,
+    "output_sha256": "ac5454b7eb393e4d66eea291eb2fa6481750700a563928c4f911f3f1ed4e1c46",
+    "matrix_instructions": 2,
+    "roi": {
+      "expand": {
+        "cycles": 24574,
+        "instructions": 697
+      }
+    },
+    "firmware_sha256": "ac2cd9a3ae35c76552c29dca58a6c3d695cd71b7797f234ef240d1ca2a86f988"
+  },
+  {
+    "mode": 2,
+    "header": [
+      4705493384016769073,
+      2,
+      3,
+      2,
+      0,
+      7,
+      0,
+      1,
+      1,
+      0,
+      0,
+      0
+    ],
+    "run_dir": "$REPO/build/tests/runs/mode2-zgjsn_13",
+    "input_sha256": "2905e5444c32532aef53c831b1b98dc80547e54373f0e90147e6616b84a6065a",
+    "seconds": 0.8675481429963838,
+    "exit_code": 0,
+    "kernel_status": 0,
+    "output_bytes": 7,
+    "output_sha256": "5da56e8ac025f348ec2156dce32769eec39054adf67e7b6f58bf0314c997a721",
+    "matrix_instructions": 2,
+    "roi": {
+      "expand": {
+        "cycles": 6247,
+        "instructions": 284
+      }
+    },
+    "firmware_sha256": "ac2cd9a3ae35c76552c29dca58a6c3d695cd71b7797f234ef240d1ca2a86f988"
+  },
+  {
+    "mode": 2,
+    "header": [
+      4705493384016769073,
+      2,
+      3,
+      2,
+      0,
+      7,
+      0,
+      63,
+      1,
+      0,
+      0,
+      0
+    ],
+    "run_dir": "$REPO/build/tests/runs/mode2-njtcmcbk",
+    "input_sha256": "915f5903a94b08a5ecada8b18a0ad3db739b4f97dd93dfcf8211eb8afc856b96",
+    "seconds": 0.9176593919983134,
+    "exit_code": 0,
+    "kernel_status": 0,
+    "output_bytes": 441,
+    "output_sha256": "4da459df009486d1602a7b08bbd9193f065fa38ee86b496f7adffc7caabcbabd",
+    "matrix_instructions": 2,
+    "roi": {
+      "expand": {
+        "cycles": 53785,
+        "instructions": 2516
+      }
+    },
+    "firmware_sha256": "ac2cd9a3ae35c76552c29dca58a6c3d695cd71b7797f234ef240d1ca2a86f988"
+  },
+  {
+    "mode": 2,
+    "header": [
+      4705493384016769073,
+      2,
+      3,
+      2,
+      0,
+      7,
+      0,
+      64,
+      1,
+      0,
+      0,
+      0
+    ],
+    "run_dir": "$REPO/build/tests/runs/mode2-chvgv7yk",
+    "input_sha256": "434a92c474266493a517c6bdab1d68977dd393eb32a2129ae338da3aa4abc1d1",
+    "seconds": 0.9169957650010474,
+    "exit_code": 0,
+    "kernel_status": 0,
+    "output_bytes": 448,
+    "output_sha256": "3856e79dd6af244c4c50cc7d0c2f88fd80a6c0b397e3f90d143e35c8f95ed9a3",
+    "matrix_instructions": 2,
+    "roi": {
+      "expand": {
+        "cycles": 12006,
+        "instructions": 450
+      }
+    },
+    "firmware_sha256": "ac2cd9a3ae35c76552c29dca58a6c3d695cd71b7797f234ef240d1ca2a86f988"
+  },
+  {
+    "mode": 2,
+    "header": [
+      4705493384016769073,
+      2,
+      3,
+      2,
+      0,
+      7,
+      0,
+      65,
+      1,
+      0,
+      0,
+      0
+    ],
+    "run_dir": "$REPO/build/tests/runs/mode2-kcishknk",
+    "input_sha256": "5b489d5d8b712545899d4017b46088b703debde2cc4d69be263397bf9c309ef0",
+    "seconds": 0.8667738579970319,
+    "exit_code": 0,
+    "kernel_status": 0,
+    "output_bytes": 455,
+    "output_sha256": "897020374d56adaf503571eb7f9f0f436ad9c891786317e9ee363b2c04201b6a",
+    "matrix_instructions": 2,
+    "roi": {
+      "expand": {
+        "cycles": 11799,
+        "instructions": 493
+      }
+    },
+    "firmware_sha256": "ac2cd9a3ae35c76552c29dca58a6c3d695cd71b7797f234ef240d1ca2a86f988"
+  },
+  {
+    "mode": 2,
+    "header": [
+      4705493384016769073,
+      2,
+      3,
+      2,
+      0,
+      7,
+      0,
+      129,
+      1,
+      0,
+      0,
+      0
+    ],
+    "run_dir": "$REPO/build/tests/runs/mode2-snwrqgmi",
+    "input_sha256": "29e112fd3cecca1b826b41ba3a7ba5c6eeae306cb013d359f256868d94125231",
+    "seconds": 0.8672441869857721,
+    "exit_code": 0,
+    "kernel_status": 0,
+    "output_bytes": 903,
+    "output_sha256": "f0c2326a52642bd46f1f2e56ecfda13a6e0007bd6702202e21e817556e520665",
+    "matrix_instructions": 2,
+    "roi": {
+      "expand": {
+        "cycles": 15631,
+        "instructions": 549
+      }
+    },
+    "firmware_sha256": "ac2cd9a3ae35c76552c29dca58a6c3d695cd71b7797f234ef240d1ca2a86f988"
+  },
+  {
+    "mode": 2,
+    "header": [
+      4705493384016769073,
+      2,
+      3,
+      2,
+      0,
+      7,
+      0,
+      1,
+      1,
+      0,
+      0,
+      0
+    ],
+    "run_dir": "$REPO/build/tests/runs/mode2-sg0i9ate",
+    "input_sha256": "f38148832f36e34c7e051c032ff047c34841b8f64830b8c8dfa75613f8aa41ba",
+    "seconds": 0.9175018650130369,
+    "exit_code": 0,
+    "kernel_status": 0,
+    "output_bytes": 7,
+    "output_sha256": "3fa2bfdaa80aff50e341f08c972537f99d09a8f5c14b3c505c14e3028c817186",
+    "matrix_instructions": 2,
+    "roi": {
+      "expand": {
+        "cycles": 6247,
+        "instructions": 284
+      }
+    },
+    "firmware_sha256": "ac2cd9a3ae35c76552c29dca58a6c3d695cd71b7797f234ef240d1ca2a86f988"
+  },
+  {
+    "mode": 2,
+    "header": [
+      4705493384016769073,
+      2,
+      3,
+      2,
+      0,
+      7,
+      0,
+      63,
+      1,
+      0,
+      0,
+      0
+    ],
+    "run_dir": "$REPO/build/tests/runs/mode2-bd_swip3",
+    "input_sha256": "78abafdfc099bbfbc3b9c09bffdc849202da061d098f985a1e53ee3a7a4ba1fd",
+    "seconds": 0.8665622980042826,
+    "exit_code": 0,
+    "kernel_status": 0,
+    "output_bytes": 441,
+    "output_sha256": "ce92593ada7a360f6549787a1581ae74bedf6ee94c8ff04601c954dcc6ea3e10",
+    "matrix_instructions": 2,
+    "roi": {
+      "expand": {
+        "cycles": 53785,
+        "instructions": 2516
+      }
+    },
+    "firmware_sha256": "ac2cd9a3ae35c76552c29dca58a6c3d695cd71b7797f234ef240d1ca2a86f988"
+  },
+  {
+    "mode": 2,
+    "header": [
+      4705493384016769073,
+      2,
+      3,
+      2,
+      0,
+      7,
+      0,
+      64,
+      1,
+      0,
+      0,
+      0
+    ],
+    "run_dir": "$REPO/build/tests/runs/mode2-vn06_cjb",
+    "input_sha256": "839b72ded3665826ef2d4d13e242def35c80ca079ac0b700b1834e35dd77abc7",
+    "seconds": 0.867853631003527,
+    "exit_code": 0,
+    "kernel_status": 0,
+    "output_bytes": 448,
+    "output_sha256": "b8b4a090971343bc6b9ea7898a14177e7d82aebb7a8607e6042b71022fa5110c",
+    "matrix_instructions": 2,
+    "roi": {
+      "expand": {
+        "cycles": 12006,
+        "instructions": 450
+      }
+    },
+    "firmware_sha256": "ac2cd9a3ae35c76552c29dca58a6c3d695cd71b7797f234ef240d1ca2a86f988"
+  },
+  {
+    "mode": 2,
+    "header": [
+      4705493384016769073,
+      2,
+      3,
+      2,
+      0,
+      7,
+      0,
+      65,
+      1,
+      0,
+      0,
+      0
+    ],
+    "run_dir": "$REPO/build/tests/runs/mode2-37cvel8u",
+    "input_sha256": "4f7f63286a84162ea6c1112d301049baaf58621f1814b37b96aef3877bad7549",
+    "seconds": 0.8680596459889784,
+    "exit_code": 0,
+    "kernel_status": 0,
+    "output_bytes": 455,
+    "output_sha256": "9b5d24ea267ea7e35f9d899e6f79d3e25c1caf9fb46898a6f5a852ce9134f21d",
+    "matrix_instructions": 2,
+    "roi": {
+      "expand": {
+        "cycles": 11799,
+        "instructions": 493
+      }
+    },
+    "firmware_sha256": "ac2cd9a3ae35c76552c29dca58a6c3d695cd71b7797f234ef240d1ca2a86f988"
+  },
+  {
+    "mode": 2,
+    "header": [
+      4705493384016769073,
+      2,
+      3,
+      2,
+      0,
+      7,
+      0,
+      129,
+      1,
+      0,
+      0,
+      0
+    ],
+    "run_dir": "$REPO/build/tests/runs/mode2-ykdbwkn6",
+    "input_sha256": "8278c586772270cd8a0384f325343bc0a3cd0ff43c364f3db5d0bd08dfc8b633",
+    "seconds": 0.8681306469952688,
+    "exit_code": 0,
+    "kernel_status": 0,
+    "output_bytes": 903,
+    "output_sha256": "c144b8db831a8015ab48e167aac08604e6bfb587c55f43f5b9d006025c13875f",
+    "matrix_instructions": 2,
+    "roi": {
+      "expand": {
+        "cycles": 15631,
+        "instructions": 549
+      }
+    },
+    "firmware_sha256": "ac2cd9a3ae35c76552c29dca58a6c3d695cd71b7797f234ef240d1ca2a86f988"
+  },
+  {
+    "mode": 2,
+    "header": [
+      4705493384016769073,
+      2,
+      3,
+      2,
+      0,
+      7,
+      0,
+      65,
+      4,
+      0,
+      0,
+      0
+    ],
+    "run_dir": "$REPO/build/tests/runs/mode2-f63h8y3u",
+    "input_sha256": "944ea2a9b8d807dc830bd7db7f331f37d1faa1df031b314fb85b82eb4c510d26",
+    "seconds": 0.9179292329936288,
+    "exit_code": 0,
+    "kernel_status": 0,
+    "output_bytes": 1820,
+    "output_sha256": "ed3d833a2ba1c8e761090eca77d60e405459f54388b5f4c1346a57701640c749",
+    "matrix_instructions": 2,
+    "roi": {
+      "expand": {
+        "cycles": 25615,
+        "instructions": 697
+      }
+    },
+    "firmware_sha256": "ac2cd9a3ae35c76552c29dca58a6c3d695cd71b7797f234ef240d1ca2a86f988"
+  },
+  {
+    "mode": 2,
+    "header": [
+      4705493384016769073,
+      2,
+      3,
+      2,
+      0,
+      7,
+      0,
+      65,
+      2,
+      0,
+      0,
+      0
+    ],
+    "run_dir": "$REPO/build/tests/runs/mode2-sdt4ji8l",
+    "input_sha256": "8c09a86dbb8ab31c1e08dbcb60ca149b5d1b84552b441449800e11d55ab732f4",
+    "seconds": 0.8672655310074333,
+    "exit_code": 0,
+    "kernel_status": 0,
+    "output_bytes": 910,
+    "output_sha256": "9f5690386dd0416f4fe944170304114d3543a248f03c459212f7446df8e0314a",
+    "matrix_instructions": 2,
+    "roi": {
+      "expand": {
+        "cycles": 16782,
+        "instructions": 585
+      }
+    },
+    "firmware_sha256": "ac2cd9a3ae35c76552c29dca58a6c3d695cd71b7797f234ef240d1ca2a86f988"
+  },
+  {
+    "mode": 2,
+    "header": [
+      4705493384016769073,
+      2,
+      3,
+      2,
+      0,
+      7,
+      0,
+      65,
+      2,
+      0,
+      0,
+      0
+    ],
+    "run_dir": "$REPO/build/tests/runs/mode2-735g7ypz",
+    "input_sha256": "8c09a86dbb8ab31c1e08dbcb60ca149b5d1b84552b441449800e11d55ab732f4",
+    "seconds": 0.9173132730065845,
+    "exit_code": 0,
+    "kernel_status": 0,
+    "output_bytes": 910,
+    "output_sha256": "9f5690386dd0416f4fe944170304114d3543a248f03c459212f7446df8e0314a",
+    "matrix_instructions": 2,
+    "roi": {
+      "expand": {
+        "cycles": 16782,
+        "instructions": 585
+      }
+    },
+    "firmware_sha256": "ac2cd9a3ae35c76552c29dca58a6c3d695cd71b7797f234ef240d1ca2a86f988"
+  },
+  {
+    "mode": 2,
+    "header": [
+      4705493384016769073,
+      2,
+      3,
+      2,
+      0,
+      7,
+      0,
+      65,
+      1,
+      0,
+      0,
+      0
+    ],
+    "run_dir": "$REPO/build/tests/runs/mode2-m3rp4dwb",
+    "input_sha256": "1dfa09a732ae9694b49c2d363b04c792b11ad61ea5ea2d10c3b2f955a6ed7809",
+    "seconds": 0.9195973199966829,
+    "exit_code": 0,
+    "kernel_status": 0,
+    "output_bytes": 455,
+    "output_sha256": "fedfaba9429b78d5988d8307f2dfd7cb74ee70561f64e419dfcfbe4ac50d294e",
+    "matrix_instructions": 2,
+    "roi": {
+      "expand": {
+        "cycles": 11799,
+        "instructions": 493
+      }
+    },
+    "firmware_sha256": "ac2cd9a3ae35c76552c29dca58a6c3d695cd71b7797f234ef240d1ca2a86f988"
+  },
+  {
+    "mode": 2,
+    "header": [
+      4705493384016769073,
+      2,
+      3,
+      2,
+      0,
+      7,
+      0,
+      65,
+      1,
+      0,
+      0,
+      0
+    ],
+    "run_dir": "$REPO/build/tests/runs/mode2-jwo4r2t4",
+    "input_sha256": "1dfa09a732ae9694b49c2d363b04c792b11ad61ea5ea2d10c3b2f955a6ed7809",
+    "seconds": 0.9179310190083925,
+    "exit_code": 0,
+    "kernel_status": 0,
+    "output_bytes": 455,
+    "output_sha256": "fedfaba9429b78d5988d8307f2dfd7cb74ee70561f64e419dfcfbe4ac50d294e",
+    "matrix_instructions": 2,
+    "roi": {
+      "expand": {
+        "cycles": 11799,
+        "instructions": 493
+      }
+    },
+    "firmware_sha256": "ac2cd9a3ae35c76552c29dca58a6c3d695cd71b7797f234ef240d1ca2a86f988"
+  },
+  {
+    "mode": 2,
+    "header": [
+      4705493384016769073,
+      2,
+      5,
+      1,
+      0,
+      8,
+      0,
+      62,
+      4,
+      0,
+      0,
+      0
+    ],
+    "run_dir": "$REPO/build/tests/runs/mode2-pespigvy",
+    "input_sha256": "7e14f9cf44f3bf8ed6bacd41e2e153b77a10111d4642d66d2f57c90c98abaf53",
+    "seconds": 0.9688028719974682,
+    "exit_code": 0,
+    "kernel_status": 0,
+    "output_bytes": 1984,
+    "output_sha256": "3da571dfed6202f77f57a40ee9f0acb29dfd0a68b02816e455c0c42ff9cda48d",
+    "matrix_instructions": 2,
+    "roi": {
+      "expand": {
+        "cycles": 46323,
+        "instructions": 1618
+      }
+    },
+    "firmware_sha256": "ac2cd9a3ae35c76552c29dca58a6c3d695cd71b7797f234ef240d1ca2a86f988"
+  },
+  {
+    "mode": 2,
+    "header": [
+      4705493384016769073,
+      2,
+      5,
+      2,
+      0,
+      13,
+      0,
+      60,
+      4,
+      0,
+      0,
+      0
+    ],
+    "run_dir": "$REPO/build/tests/runs/mode2-01r_m7v8",
+    "input_sha256": "cc3e181bdf4bf05dbfe57c6e24a0a4fdc90c57f8be1924db00fe07639abc51b5",
+    "seconds": 0.9676723779994063,
+    "exit_code": 0,
+    "kernel_status": 0,
+    "output_bytes": 3120,
+    "output_sha256": "c38d886c9b9c61248473c646450b35594bbe9ca713ce814ae755a09f6bb9eced",
+    "matrix_instructions": 2,
+    "roi": {
+      "expand": {
+        "cycles": 64803,
+        "instructions": 2263
+      }
+    },
+    "firmware_sha256": "ac2cd9a3ae35c76552c29dca58a6c3d695cd71b7797f234ef240d1ca2a86f988"
+  },
+  {
+    "mode": 2,
+    "header": [
+      4705493384016769073,
+      2,
+      5,
+      3,
+      0,
+      18,
+      0,
+      66,
+      2,
+      0,
+      0,
+      0
+    ],
+    "run_dir": "$REPO/build/tests/runs/mode2-iws6ft1z",
+    "input_sha256": "684c772d1175c3e60b6bd8a29b517a669e006c1525671d874c5b0f692e7d27fa",
+    "seconds": 0.9676660539989825,
+    "exit_code": 0,
+    "kernel_status": 0,
+    "output_bytes": 2376,
+    "output_sha256": "ca7fc059f26562b4e053b29a5adf4cfc9b7d7e4f4bdb0a8b196be466678a889f",
+    "matrix_instructions": 2,
+    "roi": {
+      "expand": {
+        "cycles": 30343,
+        "instructions": 1138
+      }
+    },
+    "firmware_sha256": "ac2cd9a3ae35c76552c29dca58a6c3d695cd71b7797f234ef240d1ca2a86f988"
+  },
+  {
+    "mode": 2,
+    "header": [
+      4705493384016769073,
+      2,
+      5,
+      4,
+      0,
+      23,
+      0,
+      65,
+      1,
+      0,
+      0,
+      0
+    ],
+    "run_dir": "$REPO/build/tests/runs/mode2-sz4f6_uh",
+    "input_sha256": "ede4ae685436a04570ca64117367c6cf9d0c7cc278f2fd651415c7f5f0a29ac8",
+    "seconds": 0.9823030389961787,
+    "exit_code": 0,
+    "kernel_status": 0,
+    "output_bytes": 1495,
+    "output_sha256": "204bd7cf962381dc80f5652089914f45203db3b4d3301d091d49bcfa666c59c7",
+    "matrix_instructions": 2,
+    "roi": {
+      "expand": {
+        "cycles": 20187,
+        "instructions": 1127
+      }
+    },
+    "firmware_sha256": "ac2cd9a3ae35c76552c29dca58a6c3d695cd71b7797f234ef240d1ca2a86f988"
+  },
+  {
+    "mode": 2,
+    "header": [
+      4705493384016769073,
+      2,
+      5,
+      8,
+      0,
+      43,
+      0,
+      4096,
+      2,
+      0,
+      0,
+      0
+    ],
+    "run_dir": "$REPO/build/tests/runs/mode2-42oxga9u",
+    "input_sha256": "6081028c6bcb35df2ad3bba008201f5a6c5070a22afcc86159120054253450f6",
+    "seconds": 8.100032373011345,
+    "exit_code": 0,
+    "kernel_status": 0,
+    "output_bytes": 352256,
+    "output_sha256": "170544929433bdcbcc8d2fd29d0956cb67413208feb00019cb96023f801fb457",
+    "matrix_instructions": 2,
+    "roi": {
+      "expand": {
+        "cycles": 1083646,
+        "instructions": 22925
+      }
+    },
+    "firmware_sha256": "ac2cd9a3ae35c76552c29dca58a6c3d695cd71b7797f234ef240d1ca2a86f988"
+  },
+  {
+    "mode": 2,
+    "header": [
+      4705493384016769073,
+      2,
+      5,
+      8,
+      0,
+      43,
+      0,
+      7168,
+      2,
+      0,
+      0,
+      0
+    ],
+    "run_dir": "$REPO/build/tests/runs/mode2-bx59vqgs",
+    "input_sha256": "0cc91b6ba3995b384be4e8d5fa33ea8ccbf526c3fdc7e559baaca9852055e553",
+    "seconds": 13.356490675010718,
+    "exit_code": 0,
+    "kernel_status": 0,
+    "output_bytes": 616448,
+    "output_sha256": "2c842dc8a3870604c8aa7d6063d7bac603cab214d4f102074cd691768d6a38f6",
+    "matrix_instructions": 2,
+    "roi": {
+      "expand": {
+        "cycles": 1874645,
+        "instructions": 39053
+      }
+    },
+    "firmware_sha256": "ac2cd9a3ae35c76552c29dca58a6c3d695cd71b7797f234ef240d1ca2a86f988"
+  },
+  {
+    "mode": 2,
+    "header": [
+      4705493384016769073,
+      2,
+      5,
+      9,
+      0,
+      48,
+      0,
+      129,
+      4,
+      0,
+      0,
+      0
+    ],
+    "run_dir": "$REPO/build/tests/runs/mode2-y1zj20vl",
+    "input_sha256": "85f335800bb4b45f06bdd4850b29cb9d49bdab2fbf9b98d92ece105d33492e6e",
+    "seconds": 1.4205769620020874,
+    "exit_code": 0,
+    "kernel_status": 0,
+    "output_bytes": 24768,
+    "output_sha256": "e8f918652a0810fe23acb3526fcdd41fea71c4e3943126f6a0e3a09035f84396",
+    "matrix_instructions": 2,
+    "roi": {
+      "expand": {
+        "cycles": 168490,
+        "instructions": 3747
+      }
+    },
+    "firmware_sha256": "ac2cd9a3ae35c76552c29dca58a6c3d695cd71b7797f234ef240d1ca2a86f988"
+  },
+  {
+    "mode": 3,
+    "header": [
+      4705493384016769073,
+      3,
+      3,
+      3,
+      0,
+      9,
+      0,
+      2049,
+      1,
+      65,
+      0,
+      0
+    ],
+    "run_dir": "$REPO/build/tests/runs/mode3-bj9he2zl",
+    "input_sha256": "2b2b953281c6ef9adc45d986b46b4815e93ca0ecdcd633bba389313a2236d7f5",
+    "seconds": 1.318499446992064,
+    "exit_code": 0,
+    "kernel_status": 0,
+    "output_bytes": 20781,
+    "output_sha256": "c81be60ab742a704f6c662b895c0e28820eff1a3bf9012953aaff127df433b17",
+    "matrix_instructions": 6,
+    "roi": {
+      "expand": {
+        "cycles": 135363,
+        "instructions": 2446
+      },
+      "sf": {
+        "cycles": 28860,
+        "instructions": 989
+      }
+    },
+    "firmware_sha256": "ac2cd9a3ae35c76552c29dca58a6c3d695cd71b7797f234ef240d1ca2a86f988"
+  },
+  {
+    "mode": 3,
+    "header": [
+      4705493384016769073,
+      3,
+      3,
+      3,
+      0,
+      9,
+      0,
+      2049,
+      1,
+      65,
+      1,
+      0
+    ],
+    "run_dir": "$REPO/build/tests/runs/mode3-gq27y4pe",
+    "input_sha256": "9f0279095efe62c03f4b712e07b150a9332961d8f4bfe1111698dccb989f723c",
+    "seconds": 1.3191699199960567,
+    "exit_code": 0,
+    "kernel_status": 0,
+    "output_bytes": 21561,
+    "output_sha256": "25984ae954a16277a255e3a3edadc549c67831c4af245be4ee6a6fea83e6dda7",
+    "matrix_instructions": 4,
+    "roi": {
+      "expand": {
+        "cycles": 135363,
+        "instructions": 2446
+      },
+      "sf": {
+        "cycles": 108814,
+        "instructions": 4295
+      }
+    },
+    "firmware_sha256": "ac2cd9a3ae35c76552c29dca58a6c3d695cd71b7797f234ef240d1ca2a86f988"
+  },
+  {
+    "mode": 3,
+    "header": [
+      4705493384016769073,
+      3,
+      3,
+      3,
+      0,
+      9,
+      0,
+      2049,
+      1,
+      17,
+      1,
+      0
+    ],
+    "run_dir": "$REPO/build/tests/runs/mode3-13cbuzmy",
+    "input_sha256": "bf9882ed202ae08faf9094f16fc5f4cb5a104d72fb7f1a7ecc3c9c12ce957f1e",
+    "seconds": 1.2683698399923742,
+    "exit_code": 0,
+    "kernel_status": 0,
+    "output_bytes": 19257,
+    "output_sha256": "ef54e0b71e7296f7536703d14611db1dd09997581eba427324d586d73019a22c",
+    "matrix_instructions": 4,
+    "roi": {
+      "expand": {
+        "cycles": 135312,
+        "instructions": 2446
+      },
+      "sf": {
+        "cycles": 34841,
+        "instructions": 1415
+      }
+    },
+    "firmware_sha256": "ac2cd9a3ae35c76552c29dca58a6c3d695cd71b7797f234ef240d1ca2a86f988"
+  },
+  {
+    "mode": 3,
+    "header": [
+      4705493384016769073,
+      3,
+      3,
+      2,
+      0,
+      7,
+      0,
+      545,
+      1,
+      18,
+      0,
+      0
+    ],
+    "run_dir": "$REPO/build/tests/runs/mode3-fiutrp01",
+    "input_sha256": "d56df9edf6b40103be538c048c26a23780233818131023d03226e2462897e77e",
+    "seconds": 1.017198235989781,
+    "exit_code": 0,
+    "kernel_status": 0,
+    "output_bytes": 4319,
+    "output_sha256": "71731adc7adf46f520e61b45abb54e83c6270cb8a0bdf3886fcd2334329aa49e",
+    "matrix_instructions": 6,
+    "roi": {
+      "expand": {
+        "cycles": 64182,
+        "instructions": 2037
+      },
+      "sf": {
+        "cycles": 17639,
+        "instructions": 781
+      }
+    },
+    "firmware_sha256": "ac2cd9a3ae35c76552c29dca58a6c3d695cd71b7797f234ef240d1ca2a86f988"
+  },
+  {
+    "mode": 3,
+    "header": [
+      4705493384016769073,
+      3,
+      3,
+      2,
+      0,
+      7,
+      0,
+      545,
+      1,
+      5,
+      0,
+      0
+    ],
+    "run_dir": "$REPO/build/tests/runs/mode3-d2vhmy38",
+    "input_sha256": "29463021ea45a858dc212ffd6a0eb326a9f56e6cfc9fc0fff58fbb61b385d535",
+    "seconds": 0.9679103860107716,
+    "exit_code": 0,
+    "kernel_status": 0,
+    "output_bytes": 3955,
+    "output_sha256": "ffa6aa5109a8b9f39d883df0907d4933023ddf13ac90c5fff8590ff1c401f0d0",
+    "matrix_instructions": 6,
+    "roi": {
+      "expand": {
+        "cycles": 64260,
+        "instructions": 2037
+      },
+      "sf": {
+        "cycles": 21944,
+        "instructions": 954
+      }
+    },
+    "firmware_sha256": "ac2cd9a3ae35c76552c29dca58a6c3d695cd71b7797f234ef240d1ca2a86f988"
+  },
+  {
+    "mode": 3,
+    "header": [
+      4705493384016769073,
+      3,
+      3,
+      2,
+      0,
+      7,
+      0,
+      545,
+      1,
+      18,
+      1,
+      0
+    ],
+    "run_dir": "$REPO/build/tests/runs/mode3-riz7xsae",
+    "input_sha256": "dc2b695899cef2312fa7af74d16caa62f8a3078a8a3d9b4210df3eb865c6a8cc",
+    "seconds": 1.02136231600889,
+    "exit_code": 0,
+    "kernel_status": 0,
+    "output_bytes": 4391,
+    "output_sha256": "08e232ac5f4afaee939cc854009b0a9bd45ea5d98484d29e63e4d893d32be371",
+    "matrix_instructions": 4,
+    "roi": {
+      "expand": {
+        "cycles": 64182,
+        "instructions": 2037
+      },
+      "sf": {
+        "cycles": 22590,
+        "instructions": 1032
+      }
+    },
+    "firmware_sha256": "ac2cd9a3ae35c76552c29dca58a6c3d695cd71b7797f234ef240d1ca2a86f988"
+  },
+  {
+    "mode": 3,
+    "header": [
+      4705493384016769073,
+      3,
+      3,
+      2,
+      0,
+      7,
+      0,
+      545,
+      1,
+      5,
+      1,
+      0
+    ],
+    "run_dir": "$REPO/build/tests/runs/mode3-e7pd4xsy",
+    "input_sha256": "cf6858fd9d55ef3615c2c479bf60bf9aa11aa883dd6d83db30c56b43c461586e",
+    "seconds": 1.0363455179904122,
+    "exit_code": 0,
+    "kernel_status": 0,
+    "output_bytes": 3975,
+    "output_sha256": "4df4a0360dfe788b2e212dcccbead0c6e287f9daf2b57ed50dae0fcfe482e1f2",
+    "matrix_instructions": 4,
+    "roi": {
+      "expand": {
+        "cycles": 64260,
+        "instructions": 2037
+      },
+      "sf": {
+        "cycles": 11024,
+        "instructions": 512
+      }
+    },
+    "firmware_sha256": "ac2cd9a3ae35c76552c29dca58a6c3d695cd71b7797f234ef240d1ca2a86f988"
+  },
+  {
+    "mode": 3,
+    "header": [
+      4705493384016769073,
+      3,
+      3,
+      2,
+      0,
+      7,
+      0,
+      545,
+      1,
+      5,
+      1,
+      0
+    ],
+    "run_dir": "$REPO/build/tests/runs/mode3-5pdp3v7i",
+    "input_sha256": "2a0aba5ce874ad999ab37fab2c41eac7b1c02d1d8bb9006af0ad50eeccb39eec",
+    "seconds": 0.9824473680055235,
+    "exit_code": 0,
+    "kernel_status": 0,
+    "output_bytes": 3975,
+    "output_sha256": "25b1b8d454d1aaa5a4e87d96f1f07c72abd96b97e9344c6c29e78e3231736c5a",
+    "matrix_instructions": 4,
+    "roi": {
+      "expand": {
+        "cycles": 64260,
+        "instructions": 2037
+      },
+      "sf": {
+        "cycles": 11024,
+        "instructions": 512
+      }
+    },
+    "firmware_sha256": "ac2cd9a3ae35c76552c29dca58a6c3d695cd71b7797f234ef240d1ca2a86f988"
+  },
+  {
+    "mode": 3,
+    "header": [
+      4705493384016769073,
+      3,
+      3,
+      2,
+      0,
+      7,
+      0,
+      545,
+      1,
+      2,
+      1,
+      0
+    ],
+    "run_dir": "$REPO/build/tests/runs/mode3-2shnzmlc",
+    "input_sha256": "48211b973051ef5a9718b3ccd993365128146e076176f89762bd9a12b2d48da3",
+    "seconds": 0.9797562250168994,
+    "exit_code": 0,
+    "kernel_status": 0,
+    "output_bytes": 3879,
+    "output_sha256": "f4cf81e6fa34222f85f10ec3341157cd39c96e94f30bdbf2ae70431509eca301",
+    "matrix_instructions": 4,
+    "roi": {
+      "expand": {
+        "cycles": 64260,
+        "instructions": 2037
+      },
+      "sf": {
+        "cycles": 8277,
+        "instructions": 392
+      }
+    },
+    "firmware_sha256": "ac2cd9a3ae35c76552c29dca58a6c3d695cd71b7797f234ef240d1ca2a86f988"
+  },
+  {
+    "mode": 3,
+    "header": [
+      4705493384016769073,
+      3,
+      4,
+      1,
+      0,
+      7,
+      0,
+      128,
+      1,
+      4,
+      0,
+      0
+    ],
+    "run_dir": "$REPO/build/tests/runs/mode3-kag66s_5",
+    "input_sha256": "767398e31dec6bde6ba5f5348832831b5b4430187e4959c2dc8398c2a64d335d",
+    "seconds": 0.8761660269810818,
+    "exit_code": 0,
+    "kernel_status": 0,
+    "output_bytes": 1008,
+    "output_sha256": "44eace69d532367e4065852b13261b24aa1b9eb29a5c62d20249dff807df997a",
+    "matrix_instructions": 4,
+    "roi": {
+      "expand": {
+        "cycles": 10240,
+        "instructions": 306
+      },
+      "sf": {
+        "cycles": 9955,
+        "instructions": 469
+      }
+    },
+    "firmware_sha256": "ac2cd9a3ae35c76552c29dca58a6c3d695cd71b7797f234ef240d1ca2a86f988"
+  },
+  {
+    "mode": 3,
+    "header": [
+      4705493384016769073,
+      3,
+      4,
+      8,
+      0,
+      35,
+      0,
+      128,
+      1,
+      4,
+      0,
+      0
+    ],
+    "run_dir": "$REPO/build/tests/runs/mode3-a61zs88g",
+    "input_sha256": "df6efb89c5756d37d5543cf9f2ddddf7edf850fed76b2c70e9770e8d154dfe58",
+    "seconds": 0.9751399820088409,
+    "exit_code": 0,
+    "kernel_status": 0,
+    "output_bytes": 5040,
+    "output_sha256": "278d5f1e8d8b52999eb306963727f2cffeba63e7fbd63743c40f4e48a95e2aae",
+    "matrix_instructions": 6,
+    "roi": {
+      "expand": {
+        "cycles": 31219,
+        "instructions": 1496
+      },
+      "sf": {
+        "cycles": 20155,
+        "instructions": 1834
+      }
+    },
+    "firmware_sha256": "ac2cd9a3ae35c76552c29dca58a6c3d695cd71b7797f234ef240d1ca2a86f988"
+  },
+  {
+    "mode": 3,
+    "header": [
+      4705493384016769073,
+      3,
+      4,
+      9,
+      0,
+      39,
+      0,
+      128,
+      1,
+      4,
+      0,
+      0
+    ],
+    "run_dir": "$REPO/build/tests/runs/mode3-vxk625tf",
+    "input_sha256": "57f09abac28cf5346fe08da5a42919948d62d0bb9fa3c6f948fd2e2f00993a08",
+    "seconds": 1.02415669101174,
+    "exit_code": 0,
+    "kernel_status": 0,
+    "output_bytes": 5616,
+    "output_sha256": "33ed5acec9701cdb00d1e0eefe9ef755977f92ac8da66ed7dedb5ef9316308ec",
+    "matrix_instructions": 4,
+    "roi": {
+      "expand": {
+        "cycles": 48536,
+        "instructions": 1522
+      },
+      "sf": {
+        "cycles": 32301,
+        "instructions": 2229
+      }
+    },
+    "firmware_sha256": "ac2cd9a3ae35c76552c29dca58a6c3d695cd71b7797f234ef240d1ca2a86f988"
+  },
+  {
+    "mode": 3,
+    "header": [
+      4705493384016769073,
+      3,
+      4,
+      1,
+      0,
+      7,
+      0,
+      128,
+      1,
+      4,
+      1,
+      0
+    ],
+    "run_dir": "$REPO/build/tests/runs/mode3-1tg2xus9",
+    "input_sha256": "1c0266692349cb2ad61d192ae0a4728f26ada53cc03f2857ec78ce2cd9487850",
+    "seconds": 0.9202313639980275,
+    "exit_code": 0,
+    "kernel_status": 0,
+    "output_bytes": 1024,
+    "output_sha256": "ff54ffa1bf6198bcc37ed542dd58cd1f7988e881f671b55939bf4db19a99aa08",
+    "matrix_instructions": 4,
+    "roi": {
+      "expand": {
+        "cycles": 10240,
+        "instructions": 306
+      },
+      "sf": {
+        "cycles": 9895,
+        "instructions": 465
+      }
+    },
+    "firmware_sha256": "ac2cd9a3ae35c76552c29dca58a6c3d695cd71b7797f234ef240d1ca2a86f988"
+  },
+  {
+    "mode": 3,
+    "header": [
+      4705493384016769073,
+      3,
+      4,
+      8,
+      0,
+      35,
+      0,
+      128,
+      1,
+      4,
+      1,
+      0
+    ],
+    "run_dir": "$REPO/build/tests/runs/mode3-09o4bwvm",
+    "input_sha256": "dde7a364c0ea7a85178af8f26f74b4c98eb9e94ee5fbfa29db710faf82ba49ed",
+    "seconds": 1.0201386050030123,
+    "exit_code": 0,
+    "kernel_status": 0,
+    "output_bytes": 5056,
+    "output_sha256": "07071622410a6a6a521bbb526334d0cc7c37a985ff765625f41e7535edeef96a",
+    "matrix_instructions": 4,
+    "roi": {
+      "expand": {
+        "cycles": 31219,
+        "instructions": 1496
+      },
+      "sf": {
+        "cycles": 26503,
+        "instructions": 1893
+      }
+    },
+    "firmware_sha256": "ac2cd9a3ae35c76552c29dca58a6c3d695cd71b7797f234ef240d1ca2a86f988"
+  },
+  {
+    "mode": 3,
+    "header": [
+      4705493384016769073,
+      3,
+      4,
+      9,
+      0,
+      39,
+      0,
+      128,
+      1,
+      4,
+      1,
+      0
+    ],
+    "run_dir": "$REPO/build/tests/runs/mode3-j5gdbs1x",
+    "input_sha256": "ec2cbf327ede4e6c543fabf070fca330f64c3655f3d3ecd5c0501aa4963a993c",
+    "seconds": 1.0193981530028395,
+    "exit_code": 0,
+    "kernel_status": 0,
+    "output_bytes": 5632,
+    "output_sha256": "633faa3f56b164daa60c79893e0bd9b58725ecb1ef39ad444a2e8a1fe5205487",
+    "matrix_instructions": 4,
+    "roi": {
+      "expand": {
+        "cycles": 48536,
+        "instructions": 1522
+      },
+      "sf": {
+        "cycles": 29063,
+        "instructions": 2097
+      }
+    },
+    "firmware_sha256": "ac2cd9a3ae35c76552c29dca58a6c3d695cd71b7797f234ef240d1ca2a86f988"
+  },
+  {
+    "mode": 3,
+    "header": [
+      4705493384016769073,
+      3,
+      3,
+      2,
+      0,
+      9,
+      0,
+      65,
+      1,
+      3,
+      0,
+      0
+    ],
+    "run_dir": "$REPO/build/tests/runs/mode3-lv6yfj16",
+    "input_sha256": "76e14d892c29b741722cf5a41be8128ab1df9983d80e48f3b0aa1c401636a234",
+    "seconds": 0.918325915990863,
+    "exit_code": 0,
+    "kernel_status": 0,
+    "output_bytes": 693,
+    "output_sha256": "060df4443be401c98388569a89f663ba2fce0f5dc129baf989373ef59a941b7d",
+    "matrix_instructions": 6,
+    "roi": {
+      "expand": {
+        "cycles": 7358,
+        "instructions": 427
+      },
+      "sf": {
+        "cycles": 10316,
+        "instructions": 623
+      }
+    },
+    "firmware_sha256": "ac2cd9a3ae35c76552c29dca58a6c3d695cd71b7797f234ef240d1ca2a86f988"
+  },
+  {
+    "mode": 3,
+    "header": [
+      4705493384016769073,
+      3,
+      3,
+      2,
+      0,
+      9,
+      0,
+      65,
+      1,
+      3,
+      1,
+      0
+    ],
+    "run_dir": "$REPO/build/tests/runs/mode3-o8u7tnwe",
+    "input_sha256": "1594a48d79e1b1ea9e17e0ecfd7d8cb3734dd03825b04fe88405894297b1ebee",
+    "seconds": 0.8663852059980854,
+    "exit_code": 0,
+    "kernel_status": 0,
+    "output_bytes": 729,
+    "output_sha256": "31597336076688020b16eec6a8355fa1d33eedb008b6dd06e91e9098ec315310",
+    "matrix_instructions": 4,
+    "roi": {
+      "expand": {
+        "cycles": 7358,
+        "instructions": 427
+      },
+      "sf": {
+        "cycles": 10887,
+        "instructions": 506
+      }
+    },
+    "firmware_sha256": "ac2cd9a3ae35c76552c29dca58a6c3d695cd71b7797f234ef240d1ca2a86f988"
+  },
+  {
+    "mode": 1,
+    "header": [
+      4705493384016769073,
+      1,
+      4,
+      2,
+      3,
+      12,
+      4,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "run_dir": "$REPO/build/tests/runs/mode1-mqa6qmcp",
+    "input_sha256": "7a83d8c2b243b3e4843c1764ea9aac76d1d830f62b08ad6c0138a94a0796222c",
+    "seconds": 0.8674361169978511,
+    "exit_code": 0,
+    "kernel_status": 0,
+    "output_bytes": 212,
+    "output_sha256": "45faca0aca8b57b52135ad53f2484e702fce4154356dde2a24b5c14f8ec4b7c8",
+    "matrix_instructions": 4,
+    "roi": {
+      "mapping": {
+        "cycles": 14307,
+        "instructions": 955
+      }
+    },
+    "firmware_sha256": "ac2cd9a3ae35c76552c29dca58a6c3d695cd71b7797f234ef240d1ca2a86f988"
+  },
+  {
+    "mode": 2,
+    "header": [
+      4705493384016769073,
+      2,
+      4,
+      2,
+      0,
+      12,
+      0,
+      65,
+      4,
+      0,
+      0,
+      0
+    ],
+    "run_dir": "$REPO/build/tests/runs/mode2-aoalgr5q",
+    "input_sha256": "c5cd5198ec2be4bc1cf6007856580c8f9c4434ff7f486ba58a8a7fd11973f9d0",
+    "seconds": 0.9174887289991602,
+    "exit_code": 0,
+    "kernel_status": 0,
+    "output_bytes": 3120,
+    "output_sha256": "3e9e4436f98c7b36c935a041b4b217b75e9a4ec2186590a4679e46af1906c623",
+    "matrix_instructions": 2,
+    "roi": {
+      "expand": {
+        "cycles": 36175,
+        "instructions": 995
+      }
+    },
+    "firmware_sha256": "ac2cd9a3ae35c76552c29dca58a6c3d695cd71b7797f234ef240d1ca2a86f988"
+  },
+  {
+    "mode": 1,
+    "header": [
+      4705493384016769073,
+      1,
+      4,
+      2,
+      3,
+      12,
+      4,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "run_dir": "$REPO/build/tests/runs/mode1-zp0sserc",
+    "input_sha256": "7a83d8c2b243b3e4843c1764ea9aac76d1d830f62b08ad6c0138a94a0796222c",
+    "seconds": 0.8683072990097571,
+    "exit_code": 0,
+    "kernel_status": 0,
+    "output_bytes": 212,
+    "output_sha256": "45faca0aca8b57b52135ad53f2484e702fce4154356dde2a24b5c14f8ec4b7c8",
+    "matrix_instructions": 4,
+    "roi": {
+      "mapping": {
+        "cycles": 14307,
+        "instructions": 955
+      }
+    },
+    "firmware_sha256": "ac2cd9a3ae35c76552c29dca58a6c3d695cd71b7797f234ef240d1ca2a86f988"
+  },
+  {
+    "mode": 2,
+    "header": [
+      4705493384016769073,
+      2,
+      4,
+      2,
+      0,
+      12,
+      0,
+      129,
+      4,
+      0,
+      0,
+      0
+    ],
+    "run_dir": "$REPO/build/tests/runs/mode2-de1exbn1",
+    "input_sha256": "e5b86c3c7ca17ff6549680792029cf8836ebe361d9087c0a08c18d73166e137d",
+    "seconds": 1.0183344310207758,
+    "exit_code": 0,
+    "kernel_status": 0,
+    "output_bytes": 6192,
+    "output_sha256": "54a88d7cd2c3078861db9b8002cba9430faf266bcfa8a863ba0ff20e1eba8290",
+    "matrix_instructions": 2,
+    "roi": {
+      "expand": {
+        "cycles": 58202,
+        "instructions": 1323
+      }
+    },
+    "firmware_sha256": "ac2cd9a3ae35c76552c29dca58a6c3d695cd71b7797f234ef240d1ca2a86f988"
+  },
+  {
+    "mode": 2,
+    "header": [
+      4705493384016769073,
+      2,
+      0,
+      2,
+      0,
+      7,
+      0,
+      65,
+      4,
+      0,
+      0,
+      0
+    ],
+    "run_dir": "$REPO/build/tests/runs/mode2-apxdd8it",
+    "input_sha256": "8677821063a2f563a2c84083adcbf4459c9acc77e0842f6c7fc220e8388c6093",
+    "seconds": 0.9177152590127662,
+    "exit_code": 0,
+    "kernel_status": 0,
+    "output_bytes": 1820,
+    "output_sha256": "51cf8dac2f3f6249f2125aae8facfeb3178caea192a421525096d4f12ad2ddbf",
+    "matrix_instructions": 2,
+    "roi": {
+      "expand": {
+        "cycles": 11948,
+        "instructions": 403
+      }
+    },
+    "firmware_sha256": "ac2cd9a3ae35c76552c29dca58a6c3d695cd71b7797f234ef240d1ca2a86f988"
+  },
+  {
+    "mode": 2,
+    "header": [
+      4705493384016769073,
+      2,
+      3,
+      2,
+      0,
+      0,
+      0,
+      65,
+      4,
+      0,
+      0,
+      0
+    ],
+    "run_dir": "$REPO/build/tests/runs/mode2-k10xju_g",
+    "input_sha256": "e8d38eb0e9f4ef000714478a66bedf7c1a20c6315df17c5b49271b9c64e62d75",
+    "seconds": 0.8674474599829409,
+    "exit_code": 0,
+    "kernel_status": 0,
+    "output_bytes": 0,
+    "output_sha256": "524e5bd61bde81ad7e60919591bcc8bd377788739dbe900e5c6659139bf70338",
+    "matrix_instructions": 2,
+    "roi": {
+      "expand": {
+        "cycles": 4396,
+        "instructions": 238
+      }
+    },
+    "firmware_sha256": "ac2cd9a3ae35c76552c29dca58a6c3d695cd71b7797f234ef240d1ca2a86f988"
+  },
+  {
+    "mode": 3,
+    "header": [
+      4705493384016769073,
+      3,
+      0,
+      2,
+      0,
+      7,
+      0,
+      65,
+      4,
+      3,
+      0,
+      0
+    ],
+    "run_dir": "$REPO/build/tests/runs/mode3-qhqmgai4",
+    "input_sha256": "f0dd4394af58cfda90927fc290aa7a4e5f20c7ff0a2b0bcdbab3e5c4bf50328f",
+    "seconds": 0.9674603999883402,
+    "exit_code": 0,
+    "kernel_status": 0,
+    "output_bytes": 1904,
+    "output_sha256": "e5fc7c08b21d94e05ee188b876c4a5fd086170d3abc4374aa91f79a7002270c9",
+    "matrix_instructions": 6,
+    "roi": {
+      "expand": {
+        "cycles": 12272,
+        "instructions": 403
+      },
+      "sf": {
+        "cycles": 7708,
+        "instructions": 386
+      }
+    },
+    "firmware_sha256": "ac2cd9a3ae35c76552c29dca58a6c3d695cd71b7797f234ef240d1ca2a86f988"
+  },
+  {
+    "mode": 3,
+    "header": [
+      4705493384016769073,
+      3,
+      3,
+      2,
+      0,
+      0,
+      0,
+      65,
+      4,
+      3,
+      0,
+      0
+    ],
+    "run_dir": "$REPO/build/tests/runs/mode3-v4pmj_rc",
+    "input_sha256": "0b2b12dccdc87cbc43046a85335dd5833cc7a67cceeeee041ebf7e8603353ff6",
+    "seconds": 0.9184495560184587,
+    "exit_code": 0,
+    "kernel_status": 0,
+    "output_bytes": 0,
+    "output_sha256": "94d7dbcc50bc360be0b0660846b7efedcd0d44a3f64f05d8bcd725cb6cd2389a",
+    "matrix_instructions": 6,
+    "roi": {
+      "expand": {
+        "cycles": 4406,
+        "instructions": 238
+      },
+      "sf": {
+        "cycles": 5605,
+        "instructions": 326
+      }
+    },
+    "firmware_sha256": "ac2cd9a3ae35c76552c29dca58a6c3d695cd71b7797f234ef240d1ca2a86f988"
+  },
+  {
+    "mode": 3,
+    "header": [
+      4705493384016769073,
+      3,
+      0,
+      2,
+      0,
+      7,
+      0,
+      65,
+      4,
+      3,
+      1,
+      0
+    ],
+    "run_dir": "$REPO/build/tests/runs/mode3-3j0yjb95",
+    "input_sha256": "1ed440da0db844b6c8ff931d8ea5cb655ec8e691155860dd58101652aad2770d",
+    "seconds": 0.9175565289915539,
+    "exit_code": 0,
+    "kernel_status": 0,
+    "output_bytes": 1916,
+    "output_sha256": "148559a9bce8143765c85b451af4747e0927433a4079c49a6ea0c66633f3f19a",
+    "matrix_instructions": 4,
+    "roi": {
+      "expand": {
+        "cycles": 12272,
+        "instructions": 403
+      },
+      "sf": {
+        "cycles": 7056,
+        "instructions": 337
+      }
+    },
+    "firmware_sha256": "ac2cd9a3ae35c76552c29dca58a6c3d695cd71b7797f234ef240d1ca2a86f988"
+  },
+  {
+    "mode": 3,
+    "header": [
+      4705493384016769073,
+      3,
+      3,
+      2,
+      0,
+      0,
+      0,
+      65,
+      4,
+      3,
+      1,
+      0
+    ],
+    "run_dir": "$REPO/build/tests/runs/mode3-5ch1oy68",
+    "input_sha256": "d0d78d4cbc4a2bfc2e1c93a23c8e43ce52a392f33dfd552310e3722345e2d0ab",
+    "seconds": 0.9177648339828011,
+    "exit_code": 0,
+    "kernel_status": 0,
+    "output_bytes": 0,
+    "output_sha256": "94d7dbcc50bc360be0b0660846b7efedcd0d44a3f64f05d8bcd725cb6cd2389a",
+    "matrix_instructions": 4,
+    "roi": {
+      "expand": {
+        "cycles": 4406,
+        "instructions": 238
+      },
+      "sf": {
+        "cycles": 4312,
+        "instructions": 167
+      }
+    },
+    "firmware_sha256": "ac2cd9a3ae35c76552c29dca58a6c3d695cd71b7797f234ef240d1ca2a86f988"
+  }
+]
